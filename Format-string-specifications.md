@@ -22,7 +22,7 @@ The implementation format consist of 4 parameters:
 
 ### Execution
 
-The execution format consist of 3 parameters: 
+The execution format consist of 4 parameters, and 3 parameters at most: 
 - Class Tool
     - Must be **Execution** Class Tool
     - When calling a class tool, you can't specify the variable name.
