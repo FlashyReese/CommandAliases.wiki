@@ -33,7 +33,7 @@ Here is an example with comments.
 	},
 	{
 		"command": "sidebar {arg::objective#objective}",
-		"_command": "Creates /sidebar, required parameters are bound within {argument::argumentType#variableName}. This also creates the command with tab completion",
+		"_command": "Creates /sidebar, required parameters are bound within {classTool::method#variableName}. This also creates the command with tab completion",
 		"execution": [
 			{
 				"command": "scoreboard objectives setdisplay sidebar {objective}",
