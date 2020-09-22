@@ -48,4 +48,7 @@ Here is an example with comments.
 ]
 ```
 
+After editing the json you can run `/commandAliases reload` to reload them.
+
+
 Argument types can be found [here](https://minecraft.gamepedia.com/Argument_types) and [here](src/main/java/me/flashyreese/mods/commandaliases/arguments/ArgumentTypeManager.java). There are some arguments that are currently [unavailable](doc/BROKEN.md).
