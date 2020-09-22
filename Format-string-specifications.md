@@ -32,7 +32,7 @@ The execution format consist of 4 parameters, and 3 parameters at most:
     - Binds Implementation Format Specified Variable Name to Execution.
 - Formatting Type (Optional)
 
-#### Implementation Format
+#### Execution Format
 
 `{ClassTool::Method#VariableName@FormattingType}`
 
