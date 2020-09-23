@@ -50,6 +50,7 @@ Here is an example with comments.
 		"execution": [
 			{
 				"command": "tellraw @a {\"text\":\"{message@jsonString}\"}",
+				"_command": "Calling format types with @, currently jsonString(escapes some characters), toLower, toUpper",
 				"type": "CLIENT"
 			}
 		]
