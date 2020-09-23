@@ -12,10 +12,10 @@ Here is an example with comments.
 				"_command": "{this::SELF} rebinds to the player who executes the /tools",
 				"type": "SERVER",
 				"_type": "CLIENT will execute the command client sided, if you don't have OP permissions, the command give won't be executed. SERVER will execute the command as the SERVER",
-                                "messaage": "Giving Wooden Sword",
-                                "_messaage": "Optional Message",
-                                "sleep": "500",
-                                "_sleep": "Sleeps in milliseconds, you can also specify an execution class tool on it"
+				"messaage": "Giving Wooden Sword",
+				"_messaage": "Optional Message",
+				"sleep": "500",
+				"_sleep": "Sleeps in milliseconds, you can also specify an execution class tool on it"
 			},
 			{
 				"command": "give {this::SELF} minecraft:wooden_pickaxe 1",
@@ -44,6 +44,15 @@ Here is an example with comments.
 			}
 		],
 		"message": "Objective {objective} set for {this::SELF}!"
+	},
+	{
+		"command": "foo {arg::greedy_string#message}",
+		"execution": [
+			{
+				"command": "tellraw @a {\"text\":\"{message@jsonString}\"}",
+				"type": "CLIENT"
+			}
+		]
 	}
 ]
 ```
