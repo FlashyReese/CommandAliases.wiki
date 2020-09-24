@@ -1,4 +1,4 @@
-Command Aliases File will be located in `config/commandaliases.json`.
+Command Aliases File will be located in `config/commandaliases.json`. If you are using Sublime Text, enable Regular Expressions with `Alt+R` and Case sensitive with `Alt+C`. Here is the pattern being used `(\{(?<classTool>\w+)(::(?<method>[\w:]+))?(#(?<variableName>\w+))?(@(?<formattingType>\w+))?})`
 
 Here is an example with comments.
 ```json
