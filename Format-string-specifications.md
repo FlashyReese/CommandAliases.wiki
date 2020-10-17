@@ -20,7 +20,7 @@ The implementation format consist of 4 parameters:
 - `{arg::color#color}`
 - `{arg::brigadier:bool#state}`
 
-### Invalid Implementation Format
+#### Invalid Implementation Format
 - `{this::SELF@jsonString}` using optional formatting type
 - `{message@toUpper}`
 - `{message}`
