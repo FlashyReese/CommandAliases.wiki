@@ -20,6 +20,11 @@ The implementation format consist of 4 parameters:
 - `{arg::color#color}`
 - `{arg::brigadier:bool#state}`
 
+### Invalid Implementation Format
+- `{this::SELF@jsonString}` using optional formatting type
+- `{message@toUpper}`
+- `{message}`
+
 ### Execution
 
 The execution format consist of 4 parameters, and 3 parameters at most: 
@@ -36,7 +41,7 @@ The execution format consist of 4 parameters, and 3 parameters at most:
 
 `{ClassTool::Method#VariableName@FormattingType}`
 
-#### Examples of an implementation placeholder
+#### Examples of an execution placeholder
 - `{this::SELF@jsonString}` using optional formatting type
 - `{message@toUpper}`
 - `{message}`
