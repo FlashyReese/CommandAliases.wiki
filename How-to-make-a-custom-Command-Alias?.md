@@ -62,3 +62,17 @@ After editing the json you can run `/commandAliases reload` to reload them.
 
 
 Argument types can be found [here](https://minecraft.gamepedia.com/Argument_types) and [here](https://github.com/FlashyReese/CommandAliases/blob/1.16.x/dev/src/main/java/me/flashyreese/mods/commandaliases/classtool/impl/argument/ArgumentTypeManager.java). There are some arguments that are currently [unavailable](https://github.com/FlashyReese/CommandAliases/blob/1.16.x/dev/doc/BROKEN.md).
+
+# Reassigning commands
+You can also reassign existing commands using this format
+
+```json
+    {
+      "command": "help",
+      "_command": "The command literal to reassign",
+      "reassignOriginal": "minecraft:help",
+      "_reassignOriginal": "The new command literal to reassign to",
+      "reassignOnly": true,
+      "_reassignOnly": "This field isn't mandatory it's default value is false meaning you can directly create a command alias within this object. If you set this to true it will only reassign them"
+    }
+```
