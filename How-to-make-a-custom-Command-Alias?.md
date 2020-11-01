@@ -67,12 +67,38 @@ Argument types can be found [here](https://minecraft.gamepedia.com/Argument_type
 You can also reassign existing commands using this format
 
 ```json
-    {
-      "command": "help",
-      "_command": "The command literal to reassign",
-      "reassignOriginal": "minecraft:help",
-      "_reassignOriginal": "The new command literal to reassign to",
-      "reassignOnly": true,
-      "_reassignOnly": "This field isn't mandatory it's default value is false meaning you can directly create a command alias within this object. If you set this to true it will only reassign them"
-    }
+{
+	"command": "help",
+	"_command": "The command literal to reassign",
+	"reassignOriginal": "minecraft:help",
+	"_reassignOriginal": "The new command literal to reassign to",
+	"reassignOnly": true,
+	"_reassignOnly": "This field isn't mandatory it's default value is false meaning you can directly create a command alias within this object. If you set this to true it will only reassign them and the the execution and message fields are ignored",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword 1",
+			"_command": "{this::SELF} rebinds to the player who executes the /tools",
+			"type": "SERVER",
+			"_type": "CLIENT will execute the command client sided, if you don't have OP permissions, the command give won't be executed. SERVER will execute the command as the SERVER",
+			"messaage": "Giving Wooden Sword",
+			"_messaage": "Optional Message",
+			"sleep": "500",
+			"_sleep": "Sleeps in milliseconds, you can also specify an execution class tool on it"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_pickaxe 1",
+			"type": "SERVER"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_axe 1",
+			"type": "SERVER"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_shovel 1",
+			"type": "SERVER"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!",
+	"_message": "Optional Message that will be sent to the user, you can also specify an execution class tool on it"
+}
 ```
