@@ -102,3 +102,18 @@ You can also reassign existing commands using this format
 	"_message": "Optional Message that will be sent to the user, you can also specify an execution class tool on it"
 }
 ```
+
+# Optional arguments commands
+You can also reassign existing commands using this format
+```json
+{
+  "command": "foo {arg::brigadier:bool#bool} [arg::player#player@jsonString] [arg::greedy_string#message@jsonString]",
+  "_command": "You can set optional argument usings [] similar to required arguments",
+  "execution": [
+	{
+	  "command": "tellraw @a {\"text\":\" {bool} [message] [player]\"}",
+          "_command": "If [message] or/and [player] is no entered by the user it is replaced by blank spaces",
+	  "type": "CLIENT"
+	}
+  ]
+}
