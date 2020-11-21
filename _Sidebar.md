@@ -1,7 +1,7 @@
 - [Home](https://github.com/FlashyReese/CommandAliases/wiki)
 - Installation
 - Create a Command Alias
-  - [Create a Command Alias (0.0.9 - 0.1.5)](https://github.com/FlashyReese/CommandAliases/wiki/Create-a-Command-Alias-(0.0.9---0.1.5))
+  - [Create a Command Alias (0.0.9 - 0.1.5)](https://github.com/FlashyReese/CommandAliases/wiki/Create-a-Command-Alias-(0.0.9-to-0.1.5))
   - Command Aliases File
   - [Command Modes](https://github.com/FlashyReese/CommandAliases/wiki/Command-Modes)
     - [Command Redirect](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect)
