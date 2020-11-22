@@ -375,3 +375,41 @@ We can now specify an optional count, and for fun let's add a message.
 
 ## Examples
 
+### Local Chat Command
+
+**Created by:** @amnotbananaama
+
+It's a "local chat" command. It sends your message to players within a 200 block sphere of you.
+
+```json
+{
+	"commandMode": "COMMAND_ALIAS",
+	"command": "local {arg::greedy_string#message}",
+	"execution": [
+		{
+			"command": "execute at {this::SELF} run tellraw @a[distance=..200] {\"text\":\"[Local] {this::SELF}:{message@jsonString}\",\"color\":\"gray\"}",
+			"type": "SERVER",
+			"ignoreOptionalRemoval": true
+		}
+	]
+}
+```
+
+### Sudo Command
+
+**Created by:** @amnotbananaama
+
+A sudo command to run commands as another player.
+
+```json
+{
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sudo {arg::word#player} {arg::greedy_string#command}",
+	"execution": [
+		{
+			"command": "execute as {player} at {player} run {command}",
+			"type": "SERVER"
+		}
+	]
+}
+```
