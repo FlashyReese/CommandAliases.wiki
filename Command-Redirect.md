@@ -8,7 +8,7 @@ First, we need to set our command mode to `COMMAND_REDIRECT`.
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT"
+	"commandMode": "COMMAND_REDIRECT"
 }
 ```
 
@@ -16,8 +16,8 @@ Now that we have set our command mode, we can define our new command.
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT",
-  	"command": "s"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "s"
 }
 ```
 
@@ -25,9 +25,9 @@ Finally, we chose what existing command our new command will redirect to. In thi
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT",
-  	"command": "s",
-  	"redirectTo": "say"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "s",
+	"redirectTo": "say"
 }
 ```
 
@@ -37,9 +37,9 @@ Finally, we chose what existing command our new command will redirect to. In thi
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT",
-    "command": "stime",
-    "redirectTo": "time set"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "stime",
+	"redirectTo": "time set"
 }
 ```
 
@@ -47,9 +47,8 @@ Finally, we chose what existing command our new command will redirect to. In thi
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT",
-    "command": "display",
-    "redirectTo": "scoreboard objectives setdisplay"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "display",
+	"redirectTo": "scoreboard objectives setdisplay"
 }
 ```
-
