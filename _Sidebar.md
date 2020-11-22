@@ -1,7 +1,6 @@
 - [Home](https://github.com/FlashyReese/CommandAliases/wiki)
-- Installation
-- Command Aliases File
-- Command Aliases Commands
+- [Command Aliases File](https://github.com/FlashyReese/CommandAliases/wiki/Command-Aliases-File)
+- [Command Aliases Commands](https://github.com/FlashyReese/CommandAliases/wiki/Command-Aliases-Commands)
 - [Create a Command Alias (0.0.9 - 0.2.0)](https://github.com/FlashyReese/CommandAliases/wiki/Create-a-Command-Alias-(0.0.9-to-0.2.0))
 - Create a Command Alias
   - [Command Modes](https://github.com/FlashyReese/CommandAliases/wiki/Command-Modes)
@@ -11,5 +10,5 @@
     - [Command Alias](https://github.com/FlashyReese/CommandAliases/wiki/Command-Alias)
       - [Format String Specifications](https://github.com/FlashyReese/CommandAliases/wiki/Format-String-Specifications)
       - [Class Tools](https://github.com/FlashyReese/CommandAliases/wiki/Class-Tools)
-    - Command Reassign Alias
+    - [Command Reassign Alias](https://github.com/FlashyReese/CommandAliases/wiki/Command-Reassign-Alias)
 - Roadmap
