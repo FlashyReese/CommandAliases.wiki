@@ -375,6 +375,41 @@ We can now specify an optional count, and for fun let's add a message.
 
 ## Examples
 
+### Spawn Command
+
+**Created by:** @amnotbananaama
+
+```json
+{
+	"commandMode": "COMMAND_ALIAS",
+	"command": "spawn",
+	"execution": [
+		{
+			"command": "execute in minecraft:spawn run tp {this::SELF} 0.5 178 -9.5 0 0",
+			"type": "SERVER"
+		}
+	]
+}
+```
+
+### Broadcast Command
+
+**Created by:** @amnotbananaama
+
+```json
+{
+	"commandMode": "COMMAND_ALIAS",
+	"command": "broadcast {arg::greedy_string#message}",
+	"execution": [
+		{
+			"command": "tellraw @a [\"\",{\"text\":\"[\",\"color\":\"dark_gray\"},{\"text\":\"Broadcast\",\"color\":\"dark_red\",\"bold\": true},{\"text\":\"] \",\"color\":\"dark_gray\"},{\"text\":\"{message@jsonString}\",\"color\":\"dark_red\"}]",
+			"type": "SERVER",
+			"ignoreOptionalRemoval": true
+		}
+	]
+}
+```
+
 ### Local Chat Command
 
 **Created by:** @amnotbananaama
@@ -404,10 +439,39 @@ A sudo command to run commands as another player.
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sudo {arg::word#player} {arg::greedy_string#command}",
+	"command": "sudo {arg::player#player} {arg::greedy_string#command}",
 	"execution": [
 		{
 			"command": "execute as {player} at {player} run {command}",
+			"type": "SERVER"
+		}
+	]
+}
+```
+
+### HelpOP Command
+
+**Create by:** @amnotbananaama
+
+HelpOP command, checks for anyone on the team named "staff" online and sends your message to them. If no staff are online it gives you a link to our discord.
+
+```json
+{
+	"commandMode": "COMMAND_ALIAS",
+	"command": "helpop {arg::greedy_string#message}",
+	"execution": [
+		{
+			"command": "execute if entity @a[team=Staff] run tellraw @a[team=Staff] [\"\",{\"text\":\"[\",\"color\":\"gold\"},{\"text\":\"HelpOP\",\"color\":\"dark_red\"},{\"text\":\"] \",\"color\":\"gold\"},{\"text\":\"{this::SELF}\",\"color\":\"red\"},{\"text\":\": \",\"color\":\"white\"},{\"text\":\"{message}\",\"color\":\"red\"}]",
+			"type": "SERVER",
+			"ignoreOptionalRemoval": true
+		},
+		{
+			"command": "execute unless entity @a[team=Staff] run tellraw {this::SELF} [\"\",{\"text\":\"[\",\"color\":\"gold\"},{\"text\":\"HelpOP\",\"color\":\"dark_red\"},{\"text\":\"] \",\"color\":\"gold\"},{\"text\":\"There are currently no staff online!\",\"color\":\"red\"}]",
+			"type": "SERVER",
+			"sleep": "1000"
+		},
+		{
+			"command": "execute unless entity @a[team=Staff] run tellraw {this::SELF} [\"\",{\"text\":\"[\",\"color\":\"gold\"},{\"text\":\"HelpOP\",\"color\":\"dark_red\"},{\"text\":\"] \",\"color\":\"gold\"},{\"text\":\"You can get help in our discord:\",\"color\":\"red\"},{\"text\":\"\\n\"},{\"text\":\"URL GOES HERE\",\"color\":\"gold\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"URL GOES HERE\"}}]",
 			"type": "SERVER"
 		}
 	]
