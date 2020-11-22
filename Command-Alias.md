@@ -8,7 +8,7 @@ First, we need to set our command mode to `COMMAND_ALIAS`.
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS"
+	"commandMode": "COMMAND_ALIAS"
 }
 ```
 
@@ -16,8 +16,8 @@ Now that we have set our command mode, we can define our new command.
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools"
 }
 ```
 
@@ -25,9 +25,9 @@ Let's send a message to the command executor(the player/console that runs the co
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "message": "Here are some free wooden tools"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"message": "Here are some free wooden tools"
 }
 ```
 
@@ -37,9 +37,9 @@ We can get the executor's name using `{this::SELF}`.
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -53,10 +53,10 @@ Now let's give the player a wooden sword. This can be done by using the field `e
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -64,14 +64,14 @@ We will need to create a command alias object inside the command alias.
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [
-        {
-            "command": "give {this::SELF} minecraft:wooden_sword"
-        }
-    ],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -79,15 +79,15 @@ Before we go ahead and run the command. We need to define the type of execution 
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [
-        {
-            "command": "give {this::SELF} minecraft:wooden_sword",
-            "type": "SERVER"
-        }
-    ],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword",
+			"type": "SERVER"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -95,27 +95,27 @@ Now let's give the player all the wooden tools.
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [
-        {
-            "command": "give {this::SELF} minecraft:wooden_sword",
-            "type": "SERVER"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_pickaxe",
-          	"type": "SERVER"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_axe",
-          	"type": "SERVER"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_shovel",
-          	"type": "SERVER"
-        }
-    ],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword",
+			"type": "SERVER"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_pickaxe",
+			"type": "SERVER"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_axe",
+			"type": "SERVER"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_shovel",
+			"type": "SERVER"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -123,30 +123,30 @@ We can also add a delay between commands using `sleep`. Sleeps in milliseconds, 
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [
-        {
-            "command": "give {this::SELF} minecraft:wooden_sword",
-            "type": "SERVER",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_pickaxe",
-          	"type": "SERVER",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_axe",
-          	"type": "SERVER",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_shovel",
-          	"type": "SERVER"
-        }
-    ],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword",
+			"type": "SERVER",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_pickaxe",
+			"type": "SERVER",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_axe",
+			"type": "SERVER",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_shovel",
+			"type": "SERVER"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -154,34 +154,34 @@ You can also add a message in command alias object. Which also binds execution c
 
 ```json
 {
-  	"commandMode": "COMMAND_ALIAS",
-  	"command": "tools",
-    "execution": [
-        {
-            "command": "give {this::SELF} minecraft:wooden_sword",
-            "type": "SERVER",
-            "message": "Here is a wooden sword",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_pickaxe",
-          	"type": "SERVER",
-            "message": "Here is a wooden pickaxe",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_axe",
-          	"type": "SERVER",
-            "message": "Here is a wooden axe",
-            "sleep": "1000"
-        },
-        {
-          	"command": "give {this::SELF} minecraft:wooden_shovel",
-          	"type": "SERVER",
-            "message": "Here is a wooden shovel, {this::SELF@toUpper}!"
-        }
-    ],
-    "message": "Here are some free wooden tools, {this::SELF}!"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "tools",
+	"execution": [
+		{
+			"command": "give {this::SELF} minecraft:wooden_sword",
+			"type": "SERVER",
+			"message": "Here is a wooden sword",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_pickaxe",
+			"type": "SERVER",
+			"message": "Here is a wooden pickaxe",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_axe",
+			"type": "SERVER",
+			"message": "Here is a wooden axe",
+			"sleep": "1000"
+		},
+		{
+			"command": "give {this::SELF} minecraft:wooden_shovel",
+			"type": "SERVER",
+			"message": "Here is a wooden shovel, {this::SELF@toUpper}!"
+		}
+	],
+	"message": "Here are some free wooden tools, {this::SELF}!"
 }
 ```
 
@@ -206,9 +206,9 @@ Now let's say I have a command redirect that isn't working how I would like it t
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT",
-    "command": "sidebar",
-    "redirectTo": "scoreboard objectives setdisplay sidebar"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "sidebar",
+	"redirectTo": "scoreboard objectives setdisplay sidebar"
 }
 ```
 
@@ -220,8 +220,8 @@ Let's setup our command alias
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "sidebar"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sidebar"
 }
 ```
 
@@ -229,8 +229,8 @@ The command `/scoreboard objectives setdisplay sidebar <objective>` takes in an 
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "sidebar {arg::objective}"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sidebar {arg::objective}"
 }
 ```
 
@@ -238,8 +238,8 @@ Now that we have specified our argument type, you will need to assign it a varia
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "sidebar {arg::objective#Objective}"
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sidebar {arg::objective#Objective}"
 }
 ```
 
@@ -247,13 +247,13 @@ To continue, we will bind our `Objective` to our execution command.
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "sidebar {arg::objective#Objective}",
-    "execution": [
-        {
-            "command": "scoreboard objectives setdisplay sidebar {Objective}"
-        }
-    ]
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sidebar {arg::objective#Objective}",
+	"execution": [
+		{
+			"command": "scoreboard objectives setdisplay sidebar {Objective}"
+		}
+	]
 }
 ```
 
@@ -261,14 +261,14 @@ The `/scoreboard` command is using used by mapmakers and server operators. So in
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "sidebar {arg::objective#Objective}",
-    "execution": [
-        {
-            "command": "scoreboard objectives setdisplay sidebar {Objective}",
-            "type": "CLIENT"
-        }
-    ]
+	"commandMode": "COMMAND_ALIAS",
+	"command": "sidebar {arg::objective#Objective}",
+	"execution": [
+		{
+			"command": "scoreboard objectives setdisplay sidebar {Objective}",
+			"type": "CLIENT"
+		}
+	]
 }
 ```
 
@@ -276,13 +276,13 @@ Now let's make a command for staffs team, side note you can set the command perm
 
 ```json
 {
-    "command": "staffchat {arg::message#message}",
+	"command": "staffchat {arg::message#message}",
 	"execution": [
-  		{
-   			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message}\"}",
-   			"type": "CLIENT"
-        }
-    ]
+		{
+			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message}\"}",
+			"type": "CLIENT"
+		}
+	]
 }
 ```
 
@@ -299,13 +299,13 @@ The reason this happens is because `message` is not escaped for JSON format. We 
 
 ```json
 {
-    "command": "staffchat {arg::message#message}",
+	"command": "staffchat {arg::message#message}",
 	"execution": [
-  		{
-   			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message@jsonString}\"}",
-   			"type": "CLIENT"
-        }
-    ]
+		{
+			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message@jsonString}\"}",
+			"type": "CLIENT"
+		}
+	]
 }
 ```
 
@@ -317,9 +317,9 @@ There are some cases you will need/want an **optional** argument. Since command 
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT",
-    "command": "g",
-    "redirectTo": "give @a"
+	"commandMode": "COMMAND_REDIRECT",
+	"command": "g",
+	"redirectTo": "give @a"
 }
 ```
 
@@ -331,14 +331,14 @@ First, we create our command alias with the required arguments
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "g {arg::item_stack#item}",
-    "execution": [
-        {
-            "command": "give {this::SELF} {item}",
-            "type": "CLIENT"
-        }
-    ]
+	"commandMode": "COMMAND_ALIAS",
+	"command": "g {arg::item_stack#item}",
+	"execution": [
+		{
+			"command": "give {this::SELF} {item}",
+			"type": "CLIENT"
+		}
+	]
 }
 ```
 
@@ -346,14 +346,14 @@ Assuming we want an optional count argument we specify them within `[]` instead 
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "g {arg::item_stack#item} [arg::brigadier:integer#count]",
-    "execution": [
-        {
-            "command": "give {this::SELF} {item} [count]",
-            "type": "CLIENT"
-        }
-    ]
+	"commandMode": "COMMAND_ALIAS",
+	"command": "g {arg::item_stack#item} [arg::brigadier:integer#count]",
+	"execution": [
+		{
+			"command": "give {this::SELF} {item} [count]",
+			"type": "CLIENT"
+		}
+	]
 }
 ```
 
@@ -361,18 +361,17 @@ We can now specify an optional count, and for fun let's add a message.
 
 ```json
 {
-    "commandMode": "COMMAND_ALIAS",
-    "command": "g {arg::item_stack#item} [arg::brigadier:integer#count]",
-    "execution": [
-        {
-            "command": "give {this::SELF} {item} [count]",
-            "type": "CLIENT",
-            "message": "We gave {this::SELF} [count]x{item}"
-        }
-    ]
+	"commandMode": "COMMAND_ALIAS",
+	"command": "g {arg::item_stack#item} [arg::brigadier:integer#count]",
+	"execution": [
+		{
+			"command": "give {this::SELF} {item} [count]",
+			"type": "CLIENT",
+			"message": "We gave {this::SELF} [count]x{item}"
+		}
+	]
 }
 ```
 
 ## Examples
 
-None at the moment.
