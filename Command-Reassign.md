@@ -8,7 +8,7 @@ First, we need to set our command mode to `COMMAND_REASSIGN`.
 
 ```json
 {
-  	"commandMode": "COMMAND_REASSIGN"
+	"commandMode": "COMMAND_REASSIGN"
 }
 ```
 
@@ -16,8 +16,8 @@ Now that we have set our command mode, we can define our new command.
 
 ```json
 {
-  	"commandMode": "COMMAND_REASSIGN",
-  	"command": "help"
+	"commandMode": "COMMAND_REASSIGN",
+	"command": "help"
 }
 ```
 
@@ -25,9 +25,9 @@ Finally, we chose what existing command our new command will reassign to. In thi
 
 ```json
 {
-  	"commandMode": "COMMAND_REASSIGN",
-  	"command": "help",
-  	"reassignTo": "minecraft:help"
+	"commandMode": "COMMAND_REASSIGN",
+	"command": "help",
+	"reassignTo": "minecraft:help"
 }
 ```
 
@@ -39,8 +39,8 @@ Finally, we chose what existing command our new command will reassign to. In thi
 
 ```json
 {
-    "commandMode": "COMMAND_REASSIGN",
-    "command": "gamemode",
-    "reassignTo": "gm"
+	"commandMode": "COMMAND_REASSIGN",
+	"command": "gamemode",
+	"reassignTo": "gm"
 }
 ```
