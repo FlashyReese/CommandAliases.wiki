@@ -25,7 +25,7 @@ After that, we chose what existing command our new command will reassign to. In 
 
 ```json
 {
-	"commandMode": "COMMAND_REASSIGN",
+	"commandMode": "COMMAND_REASSIGN_AND_ALIAS",
 	"command": "help",
 	"reassignTo": "minecraft:help"
 }
@@ -35,7 +35,7 @@ After that, we chose what existing command our new command will reassign to. In 
 
 ```json
 {
-	"commandMode": "COMMAND_REASSIGN",
+	"commandMode": "COMMAND_REASSIGN_AND_ALIAS",
 	"command": "help",
 	"reassignTo": "minecraft:help",
 	"execution": [
