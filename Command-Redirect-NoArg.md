@@ -8,7 +8,7 @@ First, we need to set our command mode to `COMMAND_REDIRECT_NOARG`.
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG"
+	"commandMode": "COMMAND_REDIRECT_NOARG"
 }
 ```
 
@@ -16,8 +16,8 @@ Now that we have set our command mode, we can define our new command.
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "easy"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "easy"
 }
 ```
 
@@ -25,9 +25,9 @@ Finally, we chose what existing command our new command will redirect to. In thi
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "easy",
-  	"redirectTo": "difficulty easy"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "easy",
+	"redirectTo": "difficulty easy"
 }
 ```
 
@@ -35,9 +35,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "gm 0",
-    "redirectTo": "gamemode survivial"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "gm 0",
+	"redirectTo": "gamemode survivial"
 }
 ```
 
@@ -49,9 +49,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "day",
-    "redirectTo": "time set day"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "day",
+	"redirectTo": "time set day"
 }
 ```
 
@@ -59,9 +59,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "night",
-    "redirectTo": "time set night"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "night",
+	"redirectTo": "time set night"
 }
 ```
 
@@ -71,9 +71,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "gm 0",
-    "redirectTo": "gamemode survival"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "gm 0",
+	"redirectTo": "gamemode survival"
 }
 ```
 
@@ -81,9 +81,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "gm 1",
-    "redirectTo": "gamemode creative"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "gm 1",
+	"redirectTo": "gamemode creative"
 }
 ```
 
@@ -91,9 +91,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "gm 2",
-    "redirectTo": "gamemode adventure"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "gm 2",
+	"redirectTo": "gamemode adventure"
 }
 ```
 
@@ -101,9 +101,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-    "commandMode": "COMMAND_REDIRECT_NOARG",
-    "command": "gm 3",
-    "redirectTo": "gamemode spectator"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "gm 3",
+	"redirectTo": "gamemode spectator"
 }
 ```
 
@@ -113,9 +113,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "peaceful",
-  	"redirectTo": "difficulty peaceful"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "peaceful",
+	"redirectTo": "difficulty peaceful"
 }
 ```
 
@@ -123,9 +123,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "easy",
-  	"redirectTo": "difficulty easy"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "easy",
+	"redirectTo": "difficulty easy"
 }
 ```
 
@@ -133,9 +133,9 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "normal",
-  	"redirectTo": "difficulty normal"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "normal",
+	"redirectTo": "difficulty normal"
 }
 ```
 
@@ -143,11 +143,8 @@ Lets create another one for `/gamemode survival`
 
 ```json
 {
-  	"commandMode": "COMMAND_REDIRECT_NOARG",
-  	"command": "hard",
-  	"redirectTo": "difficulty hard"
+	"commandMode": "COMMAND_REDIRECT_NOARG",
+	"command": "hard",
+	"redirectTo": "difficulty hard"
 }
 ```
-
-
-
