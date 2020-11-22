@@ -1,6 +1,6 @@
 # Command Aliases File
 
-Command Aliases File will be located in `config/commandaliases.json`. 
+Command Aliases File will be located in `config/commandaliases.json` it uses the JSON format. 
 
 If you are using Sublime Text, enable Regular Expressions with `Alt+R` and Case sensitive with `Alt+C`. 
 
