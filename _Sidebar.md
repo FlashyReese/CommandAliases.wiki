@@ -11,4 +11,5 @@
       - [Format String Specifications](https://github.com/FlashyReese/CommandAliases/wiki/Format-String-Specifications)
       - [Class Tools](https://github.com/FlashyReese/CommandAliases/wiki/Class-Tools)
     - [Command Reassign Alias](https://github.com/FlashyReese/CommandAliases/wiki/Command-Reassign-Alias)
+    - [Command Custom](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom)
 - Roadmap
