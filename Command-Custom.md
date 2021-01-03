@@ -18,7 +18,8 @@ Now that we have set our command mode, we can define our new command.
 {
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
-		"parent": "tools"
+		"parent": "tools",
+		"type": "literal"
 	}
 }
 ```
@@ -30,6 +31,7 @@ Let's send a message to the command executor(the player/console that runs the co
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"message": "Here are some free wooden tools"
 	}
 }
@@ -44,6 +46,7 @@ We can get the executor's name using `$executor_name()`.
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"message": "Here are some free wooden tools, $executor_name()!"
 	}
 }
@@ -62,6 +65,7 @@ Now let's give the player a wooden sword. This can be done by using the field `a
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"actions": [],
 		"message": "Here are some free wooden tools, $executor_name()!"
 	}
@@ -75,6 +79,7 @@ We will need to create a command action object inside the custom command.
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"actions": [
 			{
 				"command": "give $executor_name() minecraft:wooden_sword"
@@ -92,6 +97,7 @@ Before we go ahead and run the command. We need to define the type of execution 
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"actions": [
 			{
 				"command": "give $executor_name() minecraft:wooden_sword",
@@ -110,6 +116,7 @@ Now let's give the player all the wooden tools.
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"actions": [
 			{
 				"command": "give $executor_name() minecraft:wooden_sword",
@@ -140,6 +147,7 @@ We can also add a delay between commands using `sleep`. Sleeps in milliseconds~~
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"message": "Here are some free wooden tools, $executor_name()!",
 		"actions": [
 			{
@@ -173,6 +181,7 @@ You can also add a message in command action object. ~~Which also binds executio
 	"commandMode": "COMMAND_ALIAS",
 	"customCommand": {
 		"parent": "tools",
+		"type": "literal",
 		"message": "Here are some free wooden tools, $executor_name()!",
 		"actions": [
 			{
@@ -221,6 +230,7 @@ Now let's make a command for staffs team, you can set the command permissions le
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "staffchat",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /staffchat <Message>",
 		"children": []
@@ -228,13 +238,14 @@ Now let's make a command for staffs team, you can set the command permissions le
 }
 ```
 
- Let's create child component for `/staffchat`, the child component will be type of `argument` by default if not set it will be `literal`.
+ Let's create child component for `/staffchat`, the child component will be type of `argument` or `literal`.
 
 ```json
 {
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "staffchat",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /staffchat <Message>",
 		"children": [
@@ -255,6 +266,7 @@ An required/optional argument is determined by whether if the `message`/`actions
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "staffchat",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /staffchat <Message>",
 		"children": [
@@ -288,6 +300,7 @@ The reason this happens is because `message` is not escaped for JSON format. We 
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "staffchat",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /staffchat <Message>",
 		"children": [
@@ -332,6 +345,7 @@ First, we create our command alias with the required arguments
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "g",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /g <item> [count]",
 		"children": [
@@ -358,6 +372,7 @@ Assuming we want an optional count argument we specify them by creating another 
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "g",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /g <item> [count]",
 		"children": [
@@ -397,6 +412,7 @@ We can now specify an optional count, and for fun let's add a message.
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "g",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /g <item> [count]",
 		"children": [
@@ -437,6 +453,7 @@ We can create another child component for specifying which player to give instea
 	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "g",
+		"type": "literal",
 		"permission": 1,
 		"message": "Try using /g <item> [count]",
 		"children": [
