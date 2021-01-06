@@ -1,6 +1,6 @@
 # Command Custom
 
-**Note: This is still work in progress, binding and formatting will change in the future.**
+**Note: This is still work in progress, binding and formatting functions will change in the future.**
 
 When using command mode `COMMAND_CUSTOM`, it create a new command that can run one or more existing commands with required/optional arguments passthrough.
 
