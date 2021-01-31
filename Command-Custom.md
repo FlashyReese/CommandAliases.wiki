@@ -30,7 +30,7 @@ Let's send a message to the command executor(the player/console that runs the co
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -45,7 +45,7 @@ We can get the executor's name using `$executor_name()`.
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -64,7 +64,7 @@ Now let's give the player a wooden sword. This can be done by using the field `a
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -78,7 +78,7 @@ We will need to create a command action object inside the custom command.
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -96,7 +96,7 @@ Before we go ahead and run the command. We need to define the type of execution 
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -115,7 +115,7 @@ Now let's give the player all the wooden tools.
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -146,7 +146,7 @@ We can also add a delay between commands using `sleep`. Sleeps in milliseconds~~
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -180,7 +180,7 @@ You can also add a message in command action object. ~~Which also binds executio
 
 ```json
 {
-	"commandMode": "COMMAND_ALIAS",
+	"commandMode": "COMMAND_CUSTOM",
 	"customCommand": {
 		"parent": "tools",
 		"type": "literal",
@@ -489,7 +489,7 @@ We can create another child component for specifying which player to give instea
 				"type": "argument",
 				"argumentType": "player",
 				"message": "Try using /g <player> <item> [count]",
-				"child": [
+				"children": [
 					{
 						"child": "item",
 						"type": "argument",
