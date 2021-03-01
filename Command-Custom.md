@@ -254,7 +254,7 @@ Now let's make a command for staffs team, you can set the command permissions le
 			{
 				"child": "message",
 				"type": "argument",
-				"argumentType": "greedy_string"
+				"argumentType": "minecraft:greedy_string"
 			}
 		]
 	}
@@ -275,7 +275,7 @@ An required/optional argument is determined by whether if the `message`/`actions
 			{
 				"child": "message",
 				"type": "argument",
-				"argumentType": "greedy_string",
+				"argumentType": "minecraft:greedy_string",
 				"actions": [
 					{
 						"command": "tellraw @a[team=staff] {\"text\":\"[$executor_name()] {{message}}\"}",
@@ -309,7 +309,7 @@ The reason this happens is because `message` is not escaped for JSON format. We 
 			{
 				"child": "message",
 				"type": "argument",
-				"argumentType": "greedy_string",
+				"argumentType": "minecraft:greedy_string",
 				"actions": [
 					{
 						"command": "tellraw @a[team=staff] {\"text\":\"[$executor_name()] {{message@jsonString}}\"}",
@@ -354,7 +354,7 @@ First, we create our command alias with the required arguments
 			{
 				"child": "item",
 				"type": "argument",
-				"argumentType": "item_stack",
+				"argumentType": "minecraft:item_stack",
 				"actions": [
 					{
 						"command": "give $executor_name() {{item}}",
@@ -381,7 +381,7 @@ Assuming we want an optional count argument we specify them by creating another 
 			{
 				"child": "item",
 				"type": "argument",
-				"argumentType": "item_stack",
+				"argumentType": "minecraft:item_stack",
 				"actions": [
 					{
 						"command": "give $executor_name() {{item}}",
@@ -421,7 +421,7 @@ We can now specify an optional count, and for fun let's add a message.
 			{
 				"child": "item",
 				"type": "argument",
-				"argumentType": "item_stack",
+				"argumentType": "minecraft:item_stack",
 				"actions": [
 					{
 						"command": "give $executor_name() {{item}}",
@@ -462,7 +462,7 @@ We can create another child component for specifying which player to give instea
 			{
 				"child": "item",
 				"type": "argument",
-				"argumentType": "item_stack",
+				"argumentType": "minecraft:item_stack",
 				"actions": [
 					{
 						"command": "give $executor_name() {{item}}",
@@ -487,13 +487,13 @@ We can create another child component for specifying which player to give instea
 			{
 				"child": "player",
 				"type": "argument",
-				"argumentType": "player",
+				"argumentType": "minecraft:player",
 				"message": "Try using /g <player> <item> [count]",
 				"children": [
 					{
 						"child": "item",
 						"type": "argument",
-						"argumentType": "item_stack",
+						"argumentType": "minecraft:item_stack",
 						"actions": [
 							{
 								"command": "give {{player}} {{item}}",
