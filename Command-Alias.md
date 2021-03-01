@@ -230,7 +230,7 @@ The command `/scoreboard objectives setdisplay sidebar <objective>` takes in an 
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sidebar {arg::objective}"
+	"command": "sidebar {arg::minecraft:objective}"
 }
 ```
 
@@ -239,7 +239,7 @@ Now that we have specified our argument type, you will need to assign it a varia
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sidebar {arg::objective#Objective}"
+	"command": "sidebar {arg::minecraft:objective#Objective}"
 }
 ```
 
@@ -248,7 +248,7 @@ To continue, we will bind our `Objective` to our execution command.
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sidebar {arg::objective#Objective}",
+	"command": "sidebar {arg::minecraft:objective#Objective}",
 	"execution": [
 		{
 			"command": "scoreboard objectives setdisplay sidebar {Objective}"
@@ -262,7 +262,7 @@ The `/scoreboard` command is using used by mapmakers and server operators. So in
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sidebar {arg::objective#Objective}",
+	"command": "sidebar {arg::minecraft:objective#Objective}",
 	"execution": [
 		{
 			"command": "scoreboard objectives setdisplay sidebar {Objective}",
@@ -276,7 +276,7 @@ Now let's make a command for staffs team, side note you can set the command perm
 
 ```json
 {
-	"command": "staffchat {arg::message#message}",
+	"command": "staffchat {arg::minecraft:message#message}",
 	"execution": [
 		{
 			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message}\"}",
@@ -299,7 +299,7 @@ The reason this happens is because `message` is not escaped for JSON format. We 
 
 ```json
 {
-	"command": "staffchat {arg::message#message}",
+	"command": "staffchat {arg::minecraft:message#message}",
 	"execution": [
 		{
 			"command": "tellraw @a[team=staff] {\"text\":\"[{this::SELF}] {message@jsonString}\"}",
@@ -332,7 +332,7 @@ First, we create our command alias with the required arguments
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "g {arg::item_stack#item}",
+	"command": "g {arg::minecraft:item_stack#item}",
 	"execution": [
 		{
 			"command": "give {this::SELF} {item}",
@@ -362,7 +362,7 @@ We can now specify an optional count, and for fun let's add a message.
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "g {arg::item_stack#item} [arg::brigadier:integer#count]",
+	"command": "g {arg::minecraft:item_stack#item} [arg::brigadier:integer#count]",
 	"execution": [
 		{
 			"command": "give {this::SELF} {item} [count]",
@@ -399,7 +399,7 @@ We can now specify an optional count, and for fun let's add a message.
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "broadcast {arg::greedy_string#message}",
+	"command": "broadcast {arg::minecraft:greedy_string#message}",
 	"execution": [
 		{
 			"command": "tellraw @a [\"\",{\"text\":\"[\",\"color\":\"dark_gray\"},{\"text\":\"Broadcast\",\"color\":\"dark_red\",\"bold\": true},{\"text\":\"] \",\"color\":\"dark_gray\"},{\"text\":\"{message@jsonString}\",\"color\":\"dark_red\"}]",
@@ -419,7 +419,7 @@ It's a "local chat" command. It sends your message to players within a 200 block
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "local {arg::greedy_string#message}",
+	"command": "local {arg::minecraft:greedy_string#message}",
 	"execution": [
 		{
 			"command": "execute at {this::SELF} run tellraw @a[distance=..200] {\"text\":\"[Local] {this::SELF}:{message@jsonString}\",\"color\":\"gray\"}",
@@ -439,7 +439,7 @@ A sudo command to run commands as another player.
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "sudo {arg::player#player} {arg::greedy_string#command}",
+	"command": "sudo {arg::minecraft:player#player} {arg::minecraft:greedy_string#command}",
 	"execution": [
 		{
 			"command": "execute as {player} at {player} run {command}",
@@ -458,7 +458,7 @@ HelpOP command, checks for anyone on the team named "staff" online and sends you
 ```json
 {
 	"commandMode": "COMMAND_ALIAS",
-	"command": "helpop {arg::greedy_string#message}",
+	"command": "helpop {arg::minecraft:greedy_string#message}",
 	"execution": [
 		{
 			"command": "execute if entity @a[team=Staff] run tellraw @a[team=Staff] [\"\",{\"text\":\"[\",\"color\":\"gold\"},{\"text\":\"HelpOP\",\"color\":\"dark_red\"},{\"text\":\"] \",\"color\":\"gold\"},{\"text\":\"{this::SELF}\",\"color\":\"red\"},{\"text\":\": \",\"color\":\"white\"},{\"text\":\"{message}\",\"color\":\"red\"}]",
