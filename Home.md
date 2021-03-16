@@ -1,6 +1,6 @@
 Welcome to the Command Aliases wiki!
 
-# Command Aliases 0.3.0 and above
+# Command Aliases 0.3.0 and 0.4.2
 Click [here](https://www.youtube.com/watch?v=pi0nHkl_o-0&list=PLdB_d02dKsZi093x1vv6eiG7JCVCqYu-a) for playlist
 
 # Command Aliases 0.0.9 - 0.2.0
