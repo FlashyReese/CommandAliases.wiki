@@ -3,7 +3,7 @@
 - [Command Aliases Commands](https://github.com/FlashyReese/CommandAliases/wiki/Command-Aliases-Commands)
 - [Create a Command Alias (0.0.9 - 0.2.0)](https://github.com/FlashyReese/CommandAliases/wiki/Create-a-Command-Alias-(0.0.9-to-0.2.0))
 - Create a Command Alias (0.3.0 - 0.4.2)
-  - [Command Modes](https://github.com/FlashyReese/CommandAliases/wiki/Command-Modes)
+  - [Command Modes](https://github.com/FlashyReese/CommandAliases/wiki/Command-Modes-(0.3.0---0.4.2))
     - [Command Redirect](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect)
     - [Command Redirect NoArg](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect-NoArg)
     - [Command Reassign](https://github.com/FlashyReese/CommandAliases/wiki/Command-Reassign)
