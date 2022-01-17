@@ -7,7 +7,7 @@
 | `/commandaliases unload` | Unloads loaded command aliases                              |
 | `/commandaliases reload` | Unloads and loads command aliases from Command Aliases File |
 
-# Command Aliases Client Commands
+# Command Aliases Client Commands (0.5.0 and above)
 
 | Command                         | Description                                                                     |
 | ------------------------------- | ------------------------------------------------------------------------------- |
