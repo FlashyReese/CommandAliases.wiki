@@ -10,7 +10,7 @@
       - [Format String Specifications](https://github.com/FlashyReese/CommandAliases/wiki/Format-String-Specifications)
       - [Class Tools](https://github.com/FlashyReese/CommandAliases/wiki/Class-Tools)
     - [Command Reassign Alias](https://github.com/FlashyReese/CommandAliases/wiki/Command-Reassign-Alias-(0.5.0))
-    - [Command Custom](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom-(0.4.0-0.5.0))
+    - [Command Custom](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom-(0.4.0-0.6.0))
     - [Command Reassign Custom](https://github.com/FlashyReese/CommandAliases/wiki/Command-Reassign-Custom-(0.5.0))
 - Create a Command Alias (0.3.0 - 0.4.2)
     - [Command Redirect](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect-(0.3.0---0.4.2))
