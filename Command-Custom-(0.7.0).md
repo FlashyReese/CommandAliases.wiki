@@ -1,7 +1,7 @@
 # Command Custom
 
 ## Prerequisites
-- Read [Command Custom (0.4.0-0.6.0)](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom-(0.4.0-0.5.0))
+- Read [Command Custom (0.4.0-0.6.0)](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom-(0.4.0-0.6.0))
 
 ## Introduction
 
@@ -29,3 +29,20 @@ We are using a key-value database. You can read more about [key-value databases 
   - Returns success internally if the database of the world directory contains a key, there is no user output
 - `commandaliases database get <key>`
   - Prints key if the key exists with the database of world directory, meant for debugging purposes
+
+### Compute
+
+These commands are simple mathematical operations for storing them in the database.
+- `commandaliases compute equals <value1> <value2>`
+  - Returns `1`(all successful commands will return 1 by default this is how `requireSuccess` works by checking the the command was executed successfully) internally if `value1` is equal to `value2`
+- `commandaliases compute addition <key> <value1> <value2>`
+  - Stores the value of `value1 + value2` into database of `key`
+- `commandaliases compute subtraction <key> <value1> <value2>`
+  - Stores the value of `value1 - value2` into database of `key`
+- `commandaliases compute multiplication <key> <value1> <value2>`
+  - Stores the value of `value1 * value2` into database of `key`
+- `commandaliases compute division <key> <value1> <value2>`
+  - Stores the value of `value1 / value2` into database of `key`
+- `commandaliases compute modulus <key> <value1> <value2>`
+  - Stores the value of `value1 % value2` into database of `key`
+
