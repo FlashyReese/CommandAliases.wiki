@@ -1,8 +1,8 @@
 # Command Custom
 
-**Note: This is still work in progress, binding and formatting functions will change in the future.**
+**Note: This is still a work in progress, binding and formatting functions will change in the future.**
 
-When using command mode `COMMAND_CUSTOM`, it create a new command that can run one or more existing commands with required/optional arguments passthrough.
+When using command mode `COMMAND_CUSTOM`, it creates a new command that can run one or more existing commands with required/optional arguments passthrough.
 
 ## Create a custom command using `COMMAND_CUSTOM`
 
@@ -47,7 +47,7 @@ Let's send a message to the command executor(the player/console that runs the co
 }
 ```
 
-Let's get the executor's name and bind it into our message.
+Let's get the executor's name and bind it to our message.
 
 We can get the executor's name using `$executor_name()`.
 
@@ -97,7 +97,7 @@ We will need to create a command action object inside the custom command.
 }
 ```
 
-Before we go ahead and run the command. We need to define the type of execution between `CLIENT` and `SERVER`. Using `CLIENT` will imply that the executors runs the command(in this case the `/give` command). This means if the executor doesn't have permission to use the `/give` command our custom command will error out. Now to get around this issue, we can use `SERVER`. Using `SERVER` will imply the internal/dedicated server executes said custom command, not the executor. In this case for our `/tools` command we will need to use `SERVER` since the players don't have access to the `/give` command.
+Before we go ahead and run the command. We need to define the type of execution between `CLIENT` and `SERVER`. Using `CLIENT` will imply that the executors run the command(in this case the `/give` command). This means if the executor doesn't have permission to use the `/give` command our custom command will error out. Now to get around this issue, we can use `SERVER`. Using `SERVER` will imply the internal/dedicated server executes said the custom command, not the executor. In this case for our `/tools` command, we will need to use `SERVER` since the players don't have access to the `/give` command.
 
 ```json
 {
@@ -178,7 +178,7 @@ We can also add a delay between commands using `sleep`. Sleeps in milliseconds~~
 }
 ```
 
-You can also add a message in command action object. ~~Which also binds execution class tools objects.~~
+You can also add a message in the command action object. ~~Which also binds execution class tools objects.~~
 
 ```json
 {
@@ -226,7 +226,7 @@ You can also add a message in command action object. ~~Which also binds executio
 
 ~~Notice we also play with string formatting. This is useful in certain cases like `/tellraw`, but I will explain this further down.~~
 
-Now let's make a command for staffs team, you can set the command permissions level from 1 - 4.
+Now let's make a command for the staff team, you can set the command permissions level from 1 - 4.
 
 ```json
 {
@@ -240,7 +240,7 @@ Now let's make a command for staffs team, you can set the command permissions le
 }
 ```
 
- Let's create child component for `/staffchat`, the child component will be type of `argument` or `literal`.
+ Let's create a child component for `/staffchat`, the child component will be the type of `argument` or `literal`.
 
 ```json
 {
@@ -260,7 +260,7 @@ Now let's make a command for staffs team, you can set the command permissions le
 }
 ```
 
-An required/optional argument is determined by whether if the `message`/`actions` field are empty or not. Let's add our command action.
+A required/optional argument is determined by whether the `message`/`actions` field is empty or not. Let's add our command action.
 
 ```json
 {
@@ -293,7 +293,7 @@ An required/optional argument is determined by whether if the `message`/`actions
 3. Player321 runs `/staffchat PlayerXYZ might be "cheating"`
 4. Output will error out.
 
-The reason this happens is because `message` is not escaped for JSON format. We can get around this by formatting it using `@jsonString`.
+The reason this happens is that `message` is not escaped for JSON format. We can get around this by formatting it using `@jsonString`.
 
 ```json
 {
@@ -442,7 +442,7 @@ We can now specify an optional count, and for fun let's add a message.
 }
 ```
 
-We can create another child component for specifying which player to give instead of giving only to executor.
+We can create another child component for specifying which player to give instead of giving only to the executor.
 
 ```json
 {
