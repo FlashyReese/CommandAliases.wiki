@@ -13,3 +13,19 @@ Let's take a look at what new features were included.
 - A simple implementation of the Permission API that you can use alongside LuckPerms
 - The child component now has a list of `unsuccessfulActions` which allows running those actions if the command fails
 - The child component also has 2 new fields for `successfulMessage` and `unsuccessfulMessage` which allows for messages depending on if the command failed or not
+
+Let's get started.
+
+## Database and Compute commands
+
+### Database
+
+We are using a key-value database. You can read more about [key-value databases on Wikipedia](https://en.wikipedia.org/wiki/Key%E2%80%93value_database).
+- `commandaliases database put <key> <value>`
+  - Stores entry of a key-value into the database of the world directory, there is no user output
+- `commandaliases database delete <key>`
+  - Deletes entry of a key from the database of the world directory, there is no user output
+- `commandaliases database contains <key>`
+  - Returns success internally if the database of the world directory contains a key, there is no user output
+- `commandaliases database get <key>`
+  - Prints key if the key exists with the database of world directory, meant for debugging purposes
