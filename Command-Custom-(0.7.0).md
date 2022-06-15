@@ -16,6 +16,44 @@ Let's take a look at what new features were included.
 
 Let's get started.
 
+## Recapping a format with new features
+```json5
+  {
+    "commandMode": "COMMAND_CUSTOM", // Required | Custom Command Format
+    "customCommand": {
+      "parent": "hello", // Required | Parent command 
+      "type": "literal", // Redundant | Type of command
+      "children": [ // Optional | List of sub commands
+        {
+          "child": "name", // Required | Sub command placeholder
+          "type": "argument", // Required | Type of sub command literal or argument
+          "argumentType": "minecraft:word", // Required | Argument Type
+          "actions": [ // Optional | List of actions
+            {
+              "command": "say Hello {{name}}", // Optional
+              "commandType": "SERVER", // Optional
+              "successfulMessage": "We said hello {{name}}",  // Optional | 
+              "unsuccessfulMessage": "We failed to say hello {{name}} somehow", // Optional
+              "requireSuccess": true, // Optional | Default: false |  If set to true prevents the execution of the next action if this action command fails
+              "sleep": "1000", // Optional
+              "unsuccesfulActions": [ // Optional
+                // Action Component
+              ]
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "command": "hello World",
+          "commandType": "CLIENT"
+        }
+      ]
+    }
+  }
+```
+
+
 ## Database and Compute commands
 
 ### Database
