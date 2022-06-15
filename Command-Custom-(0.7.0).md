@@ -32,13 +32,13 @@ Let's get started.
           "argumentType": "minecraft:word", // Required | Argument Type
           "permission": 0, // Optional | If LuckPerms is not installed will fallback to these permission level
           "message": "Hello name sub command", // Optional | Executor gets a local message if child command is executed
-          "children": [// Optional | List of sub commands
+          "children": [ // Optional | List of sub commands
             // Child component
           ],
           "actions": [ // Optional | List of actions
             {
               "command": "say Hello {{name}}", // Optional | Command to execute will be processed to map variables and process functions
-              "commandType": "SERVER",, // Optional | Required if command is present
+              "commandType": "SERVER", // Optional | Required if command is present
               "message": "We tried said hello {{name}}", // Optional | Executor gets a local message
               "successfulMessage": "We said hello {{name}}",  // Optional | Executor gets a local message if command success
               "unsuccessfulMessage": "We failed to say hello {{name}} somehow", // Optional | Executor gets a local message if command fails
@@ -89,3 +89,6 @@ These commands are simple mathematical operations for storing them in the databa
 - `commandaliases compute modulus <key> <value1> <value2>`
   - Stores the value of `value1 % value2` into database of `key`
 
+## Function Processor
+
+- `$executor_name()`
