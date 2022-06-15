@@ -114,3 +114,10 @@ As of `0.7.0`
   - Returns player block position y in the argument. Example: `say $get_block_pos_y(jeb_)` and it will say in chat `64`
 - `$get_block_pos_z(player)`
   - Returns player block position z in the argument. Example: `say $get_block_pos_z(jeb_)` and it will say in chat `-10`
+
+## Permission API
+
+When you have LuckPerms installed the default permission key will be `<parent_name>.<child_name_if_any>.<child_name_of_child_if_any>` recursively.
+
+## TLDR Video
+
