@@ -1,7 +1,9 @@
 Welcome to the Command Aliases wiki!
 
 # Command Aliases 0.7.0 - Custom Commands
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/kNRw1X_FCq4/0.jpg)](https://www.youtube.com/watch?v=kNRw1X_FCq4 "Command Aliases 0.7.0 - Custom Command")
+
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/b6m0rGBCygo/0.jpg)](https://www.youtube.com/watch?v=b6m0rGBCygo "Command Aliases 0.7.0 - Custom Command - TPA commands")
 
 # Command Aliases 0.3.0 - 0.4.2
