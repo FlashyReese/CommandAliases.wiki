@@ -2,6 +2,8 @@
 - [Command Aliases File](https://github.com/FlashyReese/CommandAliases/wiki/Command-Aliases-File)
 - [Command Aliases Commands](https://github.com/FlashyReese/CommandAliases/wiki/Command-Aliases-Commands)
 - [Command Modes for 0.3.0 and above](https://github.com/FlashyReese/CommandAliases/wiki/Command-Modes)
+- Create a Command Alias (0.7.0)
+    - [Command Custom](https://github.com/FlashyReese/CommandAliases/wiki/Command-Custom-(0.7.0))
 - Create a Command Alias (0.5.0)
     - [Command Redirect](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect-(0.5.0))
     - [Command Redirect NoArg](https://github.com/FlashyReese/CommandAliases/wiki/Command-Redirect-NoArg-(0.5.0))
