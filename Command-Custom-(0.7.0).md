@@ -121,3 +121,10 @@ When you have LuckPerms installed the default permission key will be `<parent_na
 
 ## TLDR Video
 
+Wiki Explanation and Home commands
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/kNRw1X_FCq4/0.jpg)](https://www.youtube.com/watch?v=kNRw1X_FCq4 "Command Aliases 0.7.0 - Custom Command")
+
+TPA commands
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/b6m0rGBCygo/0.jpg)](https://www.youtube.com/watch?v=b6m0rGBCygo "Command Aliases 0.7.0 - Custom Command - TPA commands")
