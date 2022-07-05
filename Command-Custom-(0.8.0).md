@@ -54,3 +54,5 @@ Let's get started.
     }
   }
 ```
+
+[Gist of commands from Command-Custom-(0.7.0) with suggestion providers](https://gist.github.com/FlashyReese/d24cd9eebedce8c4b968fee30283b7c7/969b7a5644822e1a69773ee7a5aff257fb80376e)
