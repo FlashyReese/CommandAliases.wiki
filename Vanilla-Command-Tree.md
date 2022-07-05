@@ -1,1288 +1,1303 @@
-## `advancement` Command
- - `grant` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `everything` - `literal`
-		 - `from` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-		 - `only` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-				 - `criterion` - `argument` - `minecraft:word`
-		 - `through` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-		 - `until` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
- - `revoke` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `everything` - `literal`
-		 - `from` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-		 - `only` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-				 - `criterion` - `argument` - `minecraft:word`
-		 - `through` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-		 - `until` - `literal`
-			 - `advancement` - `argument` - `minecraft:resource_location`
-
-## `attribute` Command
- - `target` - `argument` - `minecraft:entity`
-	 - `attribute` - `argument` - `minecraft:resource_location`
-		 - `base` - `literal`
-			 - `get` - `literal`
-				 - `scale` - `argument` - `brigadier:double`
-			 - `set` - `literal`
-				 - `value` - `argument` - `brigadier:double`
-		 - `get` - `literal`
-			 - `scale` - `argument` - `brigadier:double`
-		 - `modifier` - `literal`
-			 - `add` - `literal`
-				 - `uuid` - `argument` - `minecraft:uuid`
-					 - `name` - `argument` - `minecraft:word`
-						 - `value` - `argument` - `brigadier:double`
-							 - `add` - `literal`
-							 - `multiply` - `literal`
-							 - `multiply_base` - `literal`
-			 - `remove` - `literal`
-				 - `uuid` - `argument` - `minecraft:uuid`
-			 - `value` - `literal`
-				 - `get` - `literal`
-					 - `uuid` - `argument` - `minecraft:uuid`
-						 - `scale` - `argument` - `brigadier:double`
-
-## `bossbar` Command
- - `add` - `literal`
-	 - `id` - `argument` - `minecraft:resource_location`
-		 - `name` - `argument` - `minecraft:component`
- - `get` - `literal`
-	 - `id` - `argument` - `minecraft:resource_location`
-		 - `max` - `literal`
-		 - `players` - `literal`
-		 - `value` - `literal`
-		 - `visible` - `literal`
- - `list` - `literal`
- - `remove` - `literal`
-	 - `id` - `argument` - `minecraft:resource_location`
- - `set` - `literal`
-	 - `id` - `argument` - `minecraft:resource_location`
-		 - `color` - `literal`
-			 - `blue` - `literal`
-			 - `green` - `literal`
-			 - `pink` - `literal`
-			 - `purple` - `literal`
-			 - `red` - `literal`
-			 - `white` - `literal`
-			 - `yellow` - `literal`
-		 - `max` - `literal`
-			 - `max` - `argument` - `brigadier:integer`
-		 - `name` - `literal`
-			 - `name` - `argument` - `minecraft:component`
-		 - `players` - `literal`
-			 - `targets` - `argument` - `minecraft:entity`
-		 - `style` - `literal`
-			 - `notched_10` - `literal`
-			 - `notched_12` - `literal`
-			 - `notched_20` - `literal`
-			 - `notched_6` - `literal`
-			 - `progress` - `literal`
-		 - `value` - `literal`
-			 - `value` - `argument` - `brigadier:integer`
-		 - `visible` - `literal`
-			 - `visible` - `argument` - `brigadier:bool`
-
-## `clear` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `item` - `argument` - `minecraft:item_predicate`
-		 - `maxCount` - `argument` - `brigadier:integer`
-
-## `clone` Command
- - `begin` - `argument` - `minecraft:block_pos`
-	 - `end` - `argument` - `minecraft:block_pos`
-		 - `destination` - `argument` - `minecraft:block_pos`
-			 - `filtered` - `literal`
-				 - `filter` - `argument` - `minecraft:block_predicate`
-					 - `force` - `literal`
-					 - `move` - `literal`
-					 - `normal` - `literal`
-			 - `masked` - `literal`
-				 - `force` - `literal`
-				 - `move` - `literal`
-				 - `normal` - `literal`
-			 - `replace` - `literal`
-				 - `force` - `literal`
-				 - `move` - `literal`
-				 - `normal` - `literal`
-
-## `data` Command
- - `get` - `literal`
-	 - `block` - `literal`
-		 - `targetPos` - `argument` - `minecraft:block_pos`
-			 - `path` - `argument` - `minecraft:nbt_path`
-				 - `scale` - `argument` - `brigadier:double`
-	 - `entity` - `literal`
-		 - `target` - `argument` - `minecraft:entity`
-			 - `path` - `argument` - `minecraft:nbt_path`
-				 - `scale` - `argument` - `brigadier:double`
-	 - `storage` - `literal`
-		 - `target` - `argument` - `minecraft:resource_location`
-			 - `path` - `argument` - `minecraft:nbt_path`
-				 - `scale` - `argument` - `brigadier:double`
- - `merge` - `literal`
-	 - `block` - `literal`
-		 - `targetPos` - `argument` - `minecraft:block_pos`
-			 - `nbt` - `argument` - `minecraft:nbt_compound_tag`
-	 - `entity` - `literal`
-		 - `target` - `argument` - `minecraft:entity`
-			 - `nbt` - `argument` - `minecraft:nbt_compound_tag`
-	 - `storage` - `literal`
-		 - `target` - `argument` - `minecraft:resource_location`
-			 - `nbt` - `argument` - `minecraft:nbt_compound_tag`
- - `modify` - `literal`
-	 - `block` - `literal`
-		 - `targetPos` - `argument` - `minecraft:block_pos`
-			 - `targetPath` - `argument` - `minecraft:nbt_path`
-				 - `append` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `insert` - `literal`
-					 - `index` - `argument` - `brigadier:integer`
-						 - `from` - `literal`
-							 - `block` - `literal`
-								 - `sourcePos` - `argument` - `minecraft:block_pos`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `entity` - `literal`
-								 - `source` - `argument` - `minecraft:entity`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `storage` - `literal`
-								 - `source` - `argument` - `minecraft:resource_location`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `value` - `literal`
-							 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `merge` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `prepend` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `set` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-	 - `entity` - `literal`
-		 - `target` - `argument` - `minecraft:entity`
-			 - `targetPath` - `argument` - `minecraft:nbt_path`
-				 - `append` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `insert` - `literal`
-					 - `index` - `argument` - `brigadier:integer`
-						 - `from` - `literal`
-							 - `block` - `literal`
-								 - `sourcePos` - `argument` - `minecraft:block_pos`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `entity` - `literal`
-								 - `source` - `argument` - `minecraft:entity`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `storage` - `literal`
-								 - `source` - `argument` - `minecraft:resource_location`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `value` - `literal`
-							 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `merge` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `prepend` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `set` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-	 - `storage` - `literal`
-		 - `target` - `argument` - `minecraft:resource_location`
-			 - `targetPath` - `argument` - `minecraft:nbt_path`
-				 - `append` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `insert` - `literal`
-					 - `index` - `argument` - `brigadier:integer`
-						 - `from` - `literal`
-							 - `block` - `literal`
-								 - `sourcePos` - `argument` - `minecraft:block_pos`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `entity` - `literal`
-								 - `source` - `argument` - `minecraft:entity`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-							 - `storage` - `literal`
-								 - `source` - `argument` - `minecraft:resource_location`
-									 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `value` - `literal`
-							 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `merge` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `prepend` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
-				 - `set` - `literal`
-					 - `from` - `literal`
-						 - `block` - `literal`
-							 - `sourcePos` - `argument` - `minecraft:block_pos`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `entity` - `literal`
-							 - `source` - `argument` - `minecraft:entity`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-						 - `storage` - `literal`
-							 - `source` - `argument` - `minecraft:resource_location`
-								 - `sourcePath` - `argument` - `minecraft:nbt_path`
-					 - `value` - `literal`
-						 - `value` - `argument` - `minecraft:nbt_tag`
- - `remove` - `literal`
-	 - `block` - `literal`
-		 - `targetPos` - `argument` - `minecraft:block_pos`
-			 - `path` - `argument` - `minecraft:nbt_path`
-	 - `entity` - `literal`
-		 - `target` - `argument` - `minecraft:entity`
-			 - `path` - `argument` - `minecraft:nbt_path`
-	 - `storage` - `literal`
-		 - `target` - `argument` - `minecraft:resource_location`
-			 - `path` - `argument` - `minecraft:nbt_path`
-
-## `datapack` Command
- - `disable` - `literal`
-	 - `name` - `argument` - `minecraft:word`
- - `enable` - `literal`
-	 - `name` - `argument` - `minecraft:word`
-		 - `after` - `literal`
-			 - `existing` - `argument` - `minecraft:word`
-		 - `before` - `literal`
-			 - `existing` - `argument` - `minecraft:word`
-		 - `first` - `literal`
-		 - `last` - `literal`
- - `list` - `literal`
-	 - `available` - `literal`
-	 - `enabled` - `literal`
-
-## `debug` Command
- - `report` - `literal`
- - `start` - `literal`
- - `stop` - `literal`
-
-## `defaultgamemode` Command
- - `adventure` - `literal`
- - `creative` - `literal`
- - `spectator` - `literal`
- - `survival` - `literal`
-
-## `difficulty` Command
- - `easy` - `literal`
- - `hard` - `literal`
- - `normal` - `literal`
- - `peaceful` - `literal`
-
-## `effect` Command
- - `clear` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `effect` - `argument` - `minecraft:mob_effect`
- - `give` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `effect` - `argument` - `minecraft:mob_effect`
-			 - `seconds` - `argument` - `brigadier:integer`
-				 - `amplifier` - `argument` - `brigadier:integer`
-					 - `hideParticles` - `argument` - `brigadier:bool`
-
-## `enchant` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `enchantment` - `argument` - `minecraft:item_enchantment`
-		 - `level` - `argument` - `brigadier:integer`
-
-## `execute` Command
- - `align` - `literal`
-	 - `axes` - `argument` - `minecraft:swizzle`
- - `anchored` - `literal`
-	 - `anchor` - `argument` - `minecraft:entity_anchor`
- - `as` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
- - `at` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
- - `facing` - `literal`
-	 - `entity` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `anchor` - `argument` - `minecraft:entity_anchor`
-	 - `pos` - `argument` - `minecraft:vec3`
- - `if` - `literal`
-	 - `block` - `literal`
-		 - `pos` - `argument` - `minecraft:block_pos`
-			 - `block` - `argument` - `minecraft:block_predicate`
-	 - `blocks` - `literal`
-		 - `start` - `argument` - `minecraft:block_pos`
-			 - `end` - `argument` - `minecraft:block_pos`
-				 - `destination` - `argument` - `minecraft:block_pos`
-					 - `all` - `literal`
-					 - `masked` - `literal`
-	 - `data` - `literal`
-		 - `block` - `literal`
-			 - `sourcePos` - `argument` - `minecraft:block_pos`
-				 - `path` - `argument` - `minecraft:nbt_path`
-		 - `entity` - `literal`
-			 - `source` - `argument` - `minecraft:entity`
-				 - `path` - `argument` - `minecraft:nbt_path`
-		 - `storage` - `literal`
-			 - `source` - `argument` - `minecraft:resource_location`
-				 - `path` - `argument` - `minecraft:nbt_path`
-	 - `entity` - `literal`
-		 - `entities` - `argument` - `minecraft:entity`
-	 - `predicate` - `literal`
-		 - `predicate` - `argument` - `minecraft:resource_location`
-	 - `score` - `literal`
-		 - `target` - `argument` - `minecraft:score_holder`
-			 - `targetObjective` - `argument` - `minecraft:objective`
-				 - `<` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `<=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `>` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `>=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `matches` - `literal`
-					 - `range` - `argument` - `minecraft:int_range`
- - `in` - `literal`
-	 - `dimension` - `argument` - `minecraft:dimension`
- - `positioned` - `literal`
-	 - `as` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-	 - `pos` - `argument` - `minecraft:vec3`
- - `rotated` - `literal`
-	 - `as` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-	 - `rot` - `argument` - `minecraft:rotation`
- - `run` - `literal`
- - `store` - `literal`
-	 - `result` - `literal`
-		 - `block` - `literal`
-			 - `targetPos` - `argument` - `minecraft:block_pos`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-		 - `bossbar` - `literal`
-			 - `id` - `argument` - `minecraft:resource_location`
-				 - `max` - `literal`
-				 - `value` - `literal`
-		 - `entity` - `literal`
-			 - `target` - `argument` - `minecraft:entity`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-		 - `score` - `literal`
-			 - `targets` - `argument` - `minecraft:score_holder`
-				 - `objective` - `argument` - `minecraft:objective`
-		 - `storage` - `literal`
-			 - `target` - `argument` - `minecraft:resource_location`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-	 - `success` - `literal`
-		 - `block` - `literal`
-			 - `targetPos` - `argument` - `minecraft:block_pos`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-		 - `bossbar` - `literal`
-			 - `id` - `argument` - `minecraft:resource_location`
-				 - `max` - `literal`
-				 - `value` - `literal`
-		 - `entity` - `literal`
-			 - `target` - `argument` - `minecraft:entity`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-		 - `score` - `literal`
-			 - `targets` - `argument` - `minecraft:score_holder`
-				 - `objective` - `argument` - `minecraft:objective`
-		 - `storage` - `literal`
-			 - `target` - `argument` - `minecraft:resource_location`
-				 - `path` - `argument` - `minecraft:nbt_path`
-					 - `byte` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `double` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `float` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `int` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `long` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
-					 - `short` - `literal`
-						 - `scale` - `argument` - `brigadier:double`
- - `unless` - `literal`
-	 - `block` - `literal`
-		 - `pos` - `argument` - `minecraft:block_pos`
-			 - `block` - `argument` - `minecraft:block_predicate`
-	 - `blocks` - `literal`
-		 - `start` - `argument` - `minecraft:block_pos`
-			 - `end` - `argument` - `minecraft:block_pos`
-				 - `destination` - `argument` - `minecraft:block_pos`
-					 - `all` - `literal`
-					 - `masked` - `literal`
-	 - `data` - `literal`
-		 - `block` - `literal`
-			 - `sourcePos` - `argument` - `minecraft:block_pos`
-				 - `path` - `argument` - `minecraft:nbt_path`
-		 - `entity` - `literal`
-			 - `source` - `argument` - `minecraft:entity`
-				 - `path` - `argument` - `minecraft:nbt_path`
-		 - `storage` - `literal`
-			 - `source` - `argument` - `minecraft:resource_location`
-				 - `path` - `argument` - `minecraft:nbt_path`
-	 - `entity` - `literal`
-		 - `entities` - `argument` - `minecraft:entity`
-	 - `predicate` - `literal`
-		 - `predicate` - `argument` - `minecraft:resource_location`
-	 - `score` - `literal`
-		 - `target` - `argument` - `minecraft:score_holder`
-			 - `targetObjective` - `argument` - `minecraft:objective`
-				 - `<` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `<=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `>` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `>=` - `literal`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-				 - `matches` - `literal`
-					 - `range` - `argument` - `minecraft:int_range`
-
-## `experience` Command
- - `add` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `amount` - `argument` - `brigadier:integer`
-			 - `levels` - `literal`
-			 - `points` - `literal`
- - `query` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `levels` - `literal`
-		 - `points` - `literal`
- - `set` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `amount` - `argument` - `brigadier:integer`
-			 - `levels` - `literal`
-			 - `points` - `literal`
-
-## `fill` Command
- - `from` - `argument` - `minecraft:block_pos`
-	 - `to` - `argument` - `minecraft:block_pos`
-		 - `block` - `argument` - `minecraft:block_state`
-			 - `destroy` - `literal`
-			 - `hollow` - `literal`
-			 - `keep` - `literal`
-			 - `outline` - `literal`
-			 - `replace` - `literal`
-				 - `filter` - `argument` - `minecraft:block_predicate`
-
-## `forceload` Command
- - `add` - `literal`
-	 - `from` - `argument` - `minecraft:column_pos`
-		 - `to` - `argument` - `minecraft:column_pos`
- - `query` - `literal`
-	 - `pos` - `argument` - `minecraft:column_pos`
- - `remove` - `literal`
-	 - `all` - `literal`
-	 - `from` - `argument` - `minecraft:column_pos`
-		 - `to` - `argument` - `minecraft:column_pos`
-
-## `function` Command
- - `name` - `argument` - `minecraft:function`
-
-## `gamemode` Command
- - `adventure` - `literal`
-	 - `target` - `argument` - `minecraft:entity`
- - `creative` - `literal`
-	 - `target` - `argument` - `minecraft:entity`
- - `spectator` - `literal`
-	 - `target` - `argument` - `minecraft:entity`
- - `survival` - `literal`
-	 - `target` - `argument` - `minecraft:entity`
-
-## `gamerule` Command
- - `announceAdvancements` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `commandBlockOutput` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `disableElytraMovementCheck` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `disableRaids` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doDaylightCycle` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doEntityDrops` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doFireTick` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doImmediateRespawn` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doInsomnia` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doLimitedCrafting` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doMobLoot` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doMobSpawning` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doPatrolSpawning` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doTileDrops` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doTraderSpawning` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `doWeatherCycle` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `drowningDamage` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `fallDamage` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `fireDamage` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `forgiveDeadPlayers` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `keepInventory` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `logAdminCommands` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `maxCommandChainLength` - `literal`
-	 - `value` - `argument` - `brigadier:integer`
- - `maxEntityCramming` - `literal`
-	 - `value` - `argument` - `brigadier:integer`
- - `mobGriefing` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `naturalRegeneration` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `randomTickSpeed` - `literal`
-	 - `value` - `argument` - `brigadier:integer`
- - `reducedDebugInfo` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `sendCommandFeedback` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `showDeathMessages` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `spawnRadius` - `literal`
-	 - `value` - `argument` - `brigadier:integer`
- - `spectatorsGenerateChunks` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
- - `universalAnger` - `literal`
-	 - `value` - `argument` - `brigadier:bool`
-
-## `give` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `item` - `argument` - `minecraft:item_stack`
-		 - `count` - `argument` - `brigadier:integer`
-
-## `help` Command
- - `command` - `argument` - `minecraft:word`
-
-## `kick` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `reason` - `argument` - `minecraft:message`
-
-## `kill` Command
- - `targets` - `argument` - `minecraft:entity`
-
-## `list` Command
- - `uuids` - `literal`
-
-## `locate` Command
- - `bastion_remnant` - `literal`
- - `buried_treasure` - `literal`
- - `desert_pyramid` - `literal`
- - `endcity` - `literal`
- - `fortress` - `literal`
- - `igloo` - `literal`
- - `jungle_pyramid` - `literal`
- - `mansion` - `literal`
- - `mineshaft` - `literal`
- - `monument` - `literal`
- - `nether_fossil` - `literal`
- - `ocean_ruin` - `literal`
- - `pillager_outpost` - `literal`
- - `ruined_portal` - `literal`
- - `shipwreck` - `literal`
- - `stronghold` - `literal`
- - `swamp_hut` - `literal`
- - `village` - `literal`
-
-## `locatebiome` Command
- - `biome` - `argument` - `minecraft:resource_location`
-
-## `loot` Command
- - `give` - `literal`
-	 - `players` - `argument` - `minecraft:entity`
-		 - `fish` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-				 - `pos` - `argument` - `minecraft:block_pos`
-					 - `mainhand` - `literal`
-					 - `offhand` - `literal`
-					 - `tool` - `argument` - `minecraft:item_stack`
-		 - `kill` - `literal`
-			 - `target` - `argument` - `minecraft:entity`
-		 - `loot` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-		 - `mine` - `literal`
-			 - `pos` - `argument` - `minecraft:block_pos`
-				 - `mainhand` - `literal`
-				 - `offhand` - `literal`
-				 - `tool` - `argument` - `minecraft:item_stack`
- - `insert` - `literal`
-	 - `targetPos` - `argument` - `minecraft:block_pos`
-		 - `fish` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-				 - `pos` - `argument` - `minecraft:block_pos`
-					 - `mainhand` - `literal`
-					 - `offhand` - `literal`
-					 - `tool` - `argument` - `minecraft:item_stack`
-		 - `kill` - `literal`
-			 - `target` - `argument` - `minecraft:entity`
-		 - `loot` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-		 - `mine` - `literal`
-			 - `pos` - `argument` - `minecraft:block_pos`
-				 - `mainhand` - `literal`
-				 - `offhand` - `literal`
-				 - `tool` - `argument` - `minecraft:item_stack`
- - `replace` - `literal`
-	 - `block` - `literal`
-		 - `targetPos` - `argument` - `minecraft:block_pos`
-			 - `slot` - `argument` - `minecraft:item_slot`
-				 - `fish` - `literal`
-					 - `loot_table` - `argument` - `minecraft:resource_location`
-						 - `pos` - `argument` - `minecraft:block_pos`
-							 - `mainhand` - `literal`
-							 - `offhand` - `literal`
-							 - `tool` - `argument` - `minecraft:item_stack`
-				 - `kill` - `literal`
-					 - `target` - `argument` - `minecraft:entity`
-				 - `loot` - `literal`
-					 - `loot_table` - `argument` - `minecraft:resource_location`
-				 - `mine` - `literal`
-					 - `pos` - `argument` - `minecraft:block_pos`
-						 - `mainhand` - `literal`
-						 - `offhand` - `literal`
-						 - `tool` - `argument` - `minecraft:item_stack`
-				 - `count` - `argument` - `brigadier:integer`
-					 - `fish` - `literal`
-						 - `loot_table` - `argument` - `minecraft:resource_location`
-							 - `pos` - `argument` - `minecraft:block_pos`
-								 - `mainhand` - `literal`
-								 - `offhand` - `literal`
-								 - `tool` - `argument` - `minecraft:item_stack`
-					 - `kill` - `literal`
-						 - `target` - `argument` - `minecraft:entity`
-					 - `loot` - `literal`
-						 - `loot_table` - `argument` - `minecraft:resource_location`
-					 - `mine` - `literal`
-						 - `pos` - `argument` - `minecraft:block_pos`
-							 - `mainhand` - `literal`
-							 - `offhand` - `literal`
-							 - `tool` - `argument` - `minecraft:item_stack`
-	 - `entity` - `literal`
-		 - `entities` - `argument` - `minecraft:entity`
-			 - `slot` - `argument` - `minecraft:item_slot`
-				 - `fish` - `literal`
-					 - `loot_table` - `argument` - `minecraft:resource_location`
-						 - `pos` - `argument` - `minecraft:block_pos`
-							 - `mainhand` - `literal`
-							 - `offhand` - `literal`
-							 - `tool` - `argument` - `minecraft:item_stack`
-				 - `kill` - `literal`
-					 - `target` - `argument` - `minecraft:entity`
-				 - `loot` - `literal`
-					 - `loot_table` - `argument` - `minecraft:resource_location`
-				 - `mine` - `literal`
-					 - `pos` - `argument` - `minecraft:block_pos`
-						 - `mainhand` - `literal`
-						 - `offhand` - `literal`
-						 - `tool` - `argument` - `minecraft:item_stack`
-				 - `count` - `argument` - `brigadier:integer`
-					 - `fish` - `literal`
-						 - `loot_table` - `argument` - `minecraft:resource_location`
-							 - `pos` - `argument` - `minecraft:block_pos`
-								 - `mainhand` - `literal`
-								 - `offhand` - `literal`
-								 - `tool` - `argument` - `minecraft:item_stack`
-					 - `kill` - `literal`
-						 - `target` - `argument` - `minecraft:entity`
-					 - `loot` - `literal`
-						 - `loot_table` - `argument` - `minecraft:resource_location`
-					 - `mine` - `literal`
-						 - `pos` - `argument` - `minecraft:block_pos`
-							 - `mainhand` - `literal`
-							 - `offhand` - `literal`
-							 - `tool` - `argument` - `minecraft:item_stack`
- - `spawn` - `literal`
-	 - `targetPos` - `argument` - `minecraft:vec3`
-		 - `fish` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-				 - `pos` - `argument` - `minecraft:block_pos`
-					 - `mainhand` - `literal`
-					 - `offhand` - `literal`
-					 - `tool` - `argument` - `minecraft:item_stack`
-		 - `kill` - `literal`
-			 - `target` - `argument` - `minecraft:entity`
-		 - `loot` - `literal`
-			 - `loot_table` - `argument` - `minecraft:resource_location`
-		 - `mine` - `literal`
-			 - `pos` - `argument` - `minecraft:block_pos`
-				 - `mainhand` - `literal`
-				 - `offhand` - `literal`
-				 - `tool` - `argument` - `minecraft:item_stack`
-
-## `me` Command
- - `action` - `argument` - `minecraft:word`
-
-## `msg` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `message` - `argument` - `minecraft:message`
-
-## `particle` Command
- - `name` - `argument` - `minecraft:particle`
-	 - `pos` - `argument` - `minecraft:vec3`
-		 - `delta` - `argument` - `minecraft:vec3`
-			 - `speed` - `argument` - `brigadier:float`
-				 - `count` - `argument` - `brigadier:integer`
-					 - `force` - `literal`
-						 - `viewers` - `argument` - `minecraft:entity`
-					 - `normal` - `literal`
-						 - `viewers` - `argument` - `minecraft:entity`
-
-## `playsound` Command
- - `sound` - `argument` - `minecraft:resource_location`
-	 - `ambient` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `block` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `hostile` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `master` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `music` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `neutral` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `player` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `record` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `voice` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-	 - `weather` - `literal`
-		 - `targets` - `argument` - `minecraft:entity`
-			 - `pos` - `argument` - `minecraft:vec3`
-				 - `volume` - `argument` - `brigadier:float`
-					 - `pitch` - `argument` - `brigadier:float`
-						 - `minVolume` - `argument` - `brigadier:float`
-
-## `publish` Command
- - `port` - `argument` - `brigadier:integer`
-
-## `recipe` Command
- - `give` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `*` - `literal`
-		 - `recipe` - `argument` - `minecraft:resource_location`
- - `take` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `*` - `literal`
-		 - `recipe` - `argument` - `minecraft:resource_location`
-
-## `reload` Command
-
-## `replaceitem` Command
- - `block` - `literal`
-	 - `pos` - `argument` - `minecraft:block_pos`
-		 - `slot` - `argument` - `minecraft:item_slot`
-			 - `item` - `argument` - `minecraft:item_stack`
-				 - `count` - `argument` - `brigadier:integer`
- - `entity` - `literal`
-	 - `targets` - `argument` - `minecraft:entity`
-		 - `slot` - `argument` - `minecraft:item_slot`
-			 - `item` - `argument` - `minecraft:item_stack`
-				 - `count` - `argument` - `brigadier:integer`
-
-## `say` Command
- - `message` - `argument` - `minecraft:message`
-
-## `schedule` Command
- - `clear` - `literal`
-	 - `function` - `argument` - `minecraft:word`
- - `function` - `literal`
-	 - `function` - `argument` - `minecraft:function`
-		 - `time` - `argument` - `minecraft:time`
-			 - `append` - `literal`
-			 - `replace` - `literal`
-
-## `scoreboard` Command
- - `objectives` - `literal`
-	 - `add` - `literal`
-		 - `objective` - `argument` - `minecraft:word`
-			 - `criteria` - `argument` - `minecraft:objective_criteria`
-				 - `displayName` - `argument` - `minecraft:component`
-	 - `list` - `literal`
-	 - `modify` - `literal`
-		 - `objective` - `argument` - `minecraft:objective`
-			 - `displayname` - `literal`
-				 - `displayName` - `argument` - `minecraft:component`
-			 - `rendertype` - `literal`
-				 - `hearts` - `literal`
-				 - `integer` - `literal`
-	 - `remove` - `literal`
-		 - `objective` - `argument` - `minecraft:objective`
-	 - `setdisplay` - `literal`
-		 - `slot` - `argument` - `minecraft:scoreboard_slot`
-			 - `objective` - `argument` - `minecraft:objective`
- - `players` - `literal`
-	 - `add` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-				 - `score` - `argument` - `brigadier:integer`
-	 - `enable` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-	 - `get` - `literal`
-		 - `target` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-	 - `list` - `literal`
-		 - `target` - `argument` - `minecraft:score_holder`
-	 - `operation` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `targetObjective` - `argument` - `minecraft:objective`
-				 - `operation` - `argument` - `minecraft:operation`
-					 - `source` - `argument` - `minecraft:score_holder`
-						 - `sourceObjective` - `argument` - `minecraft:objective`
-	 - `remove` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-				 - `score` - `argument` - `brigadier:integer`
-	 - `reset` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-	 - `set` - `literal`
-		 - `targets` - `argument` - `minecraft:score_holder`
-			 - `objective` - `argument` - `minecraft:objective`
-				 - `score` - `argument` - `brigadier:integer`
-
-## `seed` Command
-
-## `setblock` Command
- - `pos` - `argument` - `minecraft:block_pos`
-	 - `block` - `argument` - `minecraft:block_state`
-		 - `destroy` - `literal`
-		 - `keep` - `literal`
-		 - `replace` - `literal`
-
-## `setworldspawn` Command
- - `pos` - `argument` - `minecraft:block_pos`
-	 - `angle` - `argument` - `minecraft:angle`
-
-## `spawnpoint` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `pos` - `argument` - `minecraft:block_pos`
-		 - `angle` - `argument` - `minecraft:angle`
-
-## `spectate` Command
- - `target` - `argument` - `minecraft:entity`
-	 - `player` - `argument` - `minecraft:entity`
-
-## `spreadplayers` Command
- - `center` - `argument` - `minecraft:vec2`
-	 - `spreadDistance` - `argument` - `brigadier:float`
-		 - `maxRange` - `argument` - `brigadier:float`
-			 - `under` - `literal`
-				 - `maxHeight` - `argument` - `brigadier:integer`
-					 - `respectTeams` - `argument` - `brigadier:bool`
-						 - `targets` - `argument` - `minecraft:entity`
-			 - `respectTeams` - `argument` - `brigadier:bool`
-				 - `targets` - `argument` - `minecraft:entity`
-
-## `stopsound` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `*` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `ambient` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `block` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `hostile` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `master` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `music` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `neutral` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `player` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `record` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `voice` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-	 - `weather` - `literal`
-		 - `sound` - `argument` - `minecraft:resource_location`
-
-## `summon` Command
- - `entity` - `argument` - `minecraft:entity_summon`
-	 - `pos` - `argument` - `minecraft:vec3`
-		 - `nbt` - `argument` - `minecraft:nbt_compound_tag`
-
-## `tag` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `add` - `literal`
-		 - `name` - `argument` - `minecraft:word`
-	 - `list` - `literal`
-	 - `remove` - `literal`
-		 - `name` - `argument` - `minecraft:word`
-
-## `team` Command
- - `add` - `literal`
-	 - `team` - `argument` - `minecraft:word`
-		 - `displayName` - `argument` - `minecraft:component`
- - `empty` - `literal`
-	 - `team` - `argument` - `minecraft:team`
- - `join` - `literal`
-	 - `team` - `argument` - `minecraft:team`
-		 - `members` - `argument` - `minecraft:score_holder`
- - `leave` - `literal`
-	 - `members` - `argument` - `minecraft:score_holder`
- - `list` - `literal`
-	 - `team` - `argument` - `minecraft:team`
- - `modify` - `literal`
-	 - `team` - `argument` - `minecraft:team`
-		 - `collisionRule` - `literal`
-			 - `always` - `literal`
-			 - `never` - `literal`
-			 - `pushOtherTeams` - `literal`
-			 - `pushOwnTeam` - `literal`
-		 - `color` - `literal`
-			 - `value` - `argument` - `minecraft:color`
-		 - `deathMessageVisibility` - `literal`
-			 - `always` - `literal`
-			 - `hideForOtherTeams` - `literal`
-			 - `hideForOwnTeam` - `literal`
-			 - `never` - `literal`
-		 - `displayName` - `literal`
-			 - `displayName` - `argument` - `minecraft:component`
-		 - `friendlyFire` - `literal`
-			 - `allowed` - `argument` - `brigadier:bool`
-		 - `nametagVisibility` - `literal`
-			 - `always` - `literal`
-			 - `hideForOtherTeams` - `literal`
-			 - `hideForOwnTeam` - `literal`
-			 - `never` - `literal`
-		 - `prefix` - `literal`
-			 - `prefix` - `argument` - `minecraft:component`
-		 - `seeFriendlyInvisibles` - `literal`
-			 - `allowed` - `argument` - `brigadier:bool`
-		 - `suffix` - `literal`
-			 - `suffix` - `argument` - `minecraft:component`
- - `remove` - `literal`
-	 - `team` - `argument` - `minecraft:team`
-
-## `teammsg` Command
- - `message` - `argument` - `minecraft:message`
-
-## `teleport` Command
- - `destination` - `argument` - `minecraft:entity`
- - `location` - `argument` - `minecraft:vec3`
- - `targets` - `argument` - `minecraft:entity`
-	 - `destination` - `argument` - `minecraft:entity`
-	 - `location` - `argument` - `minecraft:vec3`
-		 - `facing` - `literal`
-			 - `entity` - `literal`
-				 - `facingEntity` - `argument` - `minecraft:entity`
-					 - `facingAnchor` - `argument` - `minecraft:entity_anchor`
-			 - `facingLocation` - `argument` - `minecraft:vec3`
-		 - `rotation` - `argument` - `minecraft:rotation`
-
-## `tell` Command
-
-## `tellraw` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `message` - `argument` - `minecraft:component`
-
-## `time` Command
- - `add` - `literal`
-	 - `time` - `argument` - `minecraft:time`
- - `query` - `literal`
-	 - `day` - `literal`
-	 - `daytime` - `literal`
-	 - `gametime` - `literal`
- - `set` - `literal`
-	 - `day` - `literal`
-	 - `midnight` - `literal`
-	 - `night` - `literal`
-	 - `noon` - `literal`
-	 - `time` - `argument` - `minecraft:time`
-
-## `title` Command
- - `targets` - `argument` - `minecraft:entity`
-	 - `actionbar` - `literal`
-		 - `title` - `argument` - `minecraft:component`
-	 - `clear` - `literal`
-	 - `reset` - `literal`
-	 - `subtitle` - `literal`
-		 - `title` - `argument` - `minecraft:component`
-	 - `times` - `literal`
-		 - `fadeIn` - `argument` - `brigadier:integer`
-			 - `stay` - `argument` - `brigadier:integer`
-				 - `fadeOut` - `argument` - `brigadier:integer`
-	 - `title` - `literal`
-		 - `title` - `argument` - `minecraft:component`
-
-## `tm` Command
-
-## `tp` Command
-
-## `trigger` Command
- - `objective` - `argument` - `minecraft:objective`
-	 - `add` - `literal`
-		 - `value` - `argument` - `brigadier:integer`
-	 - `set` - `literal`
-		 - `value` - `argument` - `brigadier:integer`
-
-## `w` Command
-
-## `weather` Command
- - `clear` - `literal`
-	 - `duration` - `argument` - `brigadier:integer`
- - `rain` - `literal`
-	 - `duration` - `argument` - `brigadier:integer`
- - `thunder` - `literal`
-	 - `duration` - `argument` - `brigadier:integer`
-
-## `worldborder` Command
- - `add` - `literal`
-	 - `distance` - `argument` - `brigadier:float`
-		 - `time` - `argument` - `brigadier:integer`
- - `center` - `literal`
-	 - `pos` - `argument` - `minecraft:vec2`
- - `damage` - `literal`
-	 - `amount` - `literal`
-		 - `damagePerBlock` - `argument` - `brigadier:float`
-	 - `buffer` - `literal`
-		 - `distance` - `argument` - `brigadier:float`
- - `get` - `literal`
- - `set` - `literal`
-	 - `distance` - `argument` - `brigadier:float`
-		 - `time` - `argument` - `brigadier:integer`
- - `warning` - `literal`
-	 - `distance` - `literal`
-		 - `distance` - `argument` - `brigadier:integer`
-	 - `time` - `literal`
-		 - `time` - `argument` - `brigadier:integer`
-
-## `xp` Command
+# `advancement` Command
+	- `grant` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `only` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+					- `criterion` / `argument` / `minecraft:word`
+			- `from` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `until` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `through` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `everything` / `literal`
+	- `revoke` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `only` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+					- `criterion` / `argument` / `minecraft:word`
+			- `from` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `until` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `through` / `literal`
+				- `advancement` / `argument` / `minecraft:resource_location`
+			- `everything` / `literal`
+# `attribute` Command
+	- `target` / `argument` / `minecraft:entity`
+		- `attribute` / `argument` / `null`
+			- `get` / `literal`
+				- `scale` / `argument` / `brigadier:double`
+			- `base` / `literal`
+				- `set` / `literal`
+					- `value` / `argument` / `brigadier:double`
+				- `get` / `literal`
+					- `scale` / `argument` / `brigadier:double`
+			- `modifier` / `literal`
+				- `add` / `literal`
+					- `uuid` / `argument` / `minecraft:uuid`
+						- `name` / `argument` / `minecraft:word`
+							- `value` / `argument` / `brigadier:double`
+								- `add` / `literal`
+								- `multiply` / `literal`
+								- `multiply_base` / `literal`
+				- `remove` / `literal`
+					- `uuid` / `argument` / `minecraft:uuid`
+				- `value` / `literal`
+					- `get` / `literal`
+						- `uuid` / `argument` / `minecraft:uuid`
+							- `scale` / `argument` / `brigadier:double`
+# `execute` Command
+	- `run` / `literal`
+	- `if` / `literal`
+		- `block` / `literal`
+			- `pos` / `argument` / `minecraft:block_pos`
+				- `block` / `argument` / `minecraft:block_predicate`
+		- `score` / `literal`
+			- `target` / `argument` / `minecraft:score_holder`
+				- `targetObjective` / `argument` / `minecraft:objective`
+					- `=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `<` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `<=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `>` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `>=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `matches` / `literal`
+						- `range` / `argument` / `minecraft:int_range`
+		- `blocks` / `literal`
+			- `start` / `argument` / `minecraft:block_pos`
+				- `end` / `argument` / `minecraft:block_pos`
+					- `destination` / `argument` / `minecraft:block_pos`
+						- `all` / `literal`
+						- `masked` / `literal`
+		- `entity` / `literal`
+			- `entities` / `argument` / `minecraft:entity`
+		- `predicate` / `literal`
+			- `predicate` / `argument` / `minecraft:resource_location`
+		- `data` / `literal`
+			- `entity` / `literal`
+				- `source` / `argument` / `minecraft:entity`
+					- `path` / `argument` / `minecraft:nbt_path`
+			- `block` / `literal`
+				- `sourcePos` / `argument` / `minecraft:block_pos`
+					- `path` / `argument` / `minecraft:nbt_path`
+			- `storage` / `literal`
+				- `source` / `argument` / `minecraft:resource_location`
+					- `path` / `argument` / `minecraft:nbt_path`
+	- `unless` / `literal`
+		- `block` / `literal`
+			- `pos` / `argument` / `minecraft:block_pos`
+				- `block` / `argument` / `minecraft:block_predicate`
+		- `score` / `literal`
+			- `target` / `argument` / `minecraft:score_holder`
+				- `targetObjective` / `argument` / `minecraft:objective`
+					- `=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `<` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `<=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `>` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `>=` / `literal`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+					- `matches` / `literal`
+						- `range` / `argument` / `minecraft:int_range`
+		- `blocks` / `literal`
+			- `start` / `argument` / `minecraft:block_pos`
+				- `end` / `argument` / `minecraft:block_pos`
+					- `destination` / `argument` / `minecraft:block_pos`
+						- `all` / `literal`
+						- `masked` / `literal`
+		- `entity` / `literal`
+			- `entities` / `argument` / `minecraft:entity`
+		- `predicate` / `literal`
+			- `predicate` / `argument` / `minecraft:resource_location`
+		- `data` / `literal`
+			- `entity` / `literal`
+				- `source` / `argument` / `minecraft:entity`
+					- `path` / `argument` / `minecraft:nbt_path`
+			- `block` / `literal`
+				- `sourcePos` / `argument` / `minecraft:block_pos`
+					- `path` / `argument` / `minecraft:nbt_path`
+			- `storage` / `literal`
+				- `source` / `argument` / `minecraft:resource_location`
+					- `path` / `argument` / `minecraft:nbt_path`
+	- `as` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+	- `at` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+	- `store` / `literal`
+		- `result` / `literal`
+			- `score` / `literal`
+				- `targets` / `argument` / `minecraft:score_holder`
+					- `objective` / `argument` / `minecraft:objective`
+			- `bossbar` / `literal`
+				- `id` / `argument` / `minecraft:resource_location`
+					- `value` / `literal`
+					- `max` / `literal`
+			- `entity` / `literal`
+				- `target` / `argument` / `minecraft:entity`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+			- `block` / `literal`
+				- `targetPos` / `argument` / `minecraft:block_pos`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+			- `storage` / `literal`
+				- `target` / `argument` / `minecraft:resource_location`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+		- `success` / `literal`
+			- `score` / `literal`
+				- `targets` / `argument` / `minecraft:score_holder`
+					- `objective` / `argument` / `minecraft:objective`
+			- `bossbar` / `literal`
+				- `id` / `argument` / `minecraft:resource_location`
+					- `value` / `literal`
+					- `max` / `literal`
+			- `entity` / `literal`
+				- `target` / `argument` / `minecraft:entity`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+			- `block` / `literal`
+				- `targetPos` / `argument` / `minecraft:block_pos`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+			- `storage` / `literal`
+				- `target` / `argument` / `minecraft:resource_location`
+					- `path` / `argument` / `minecraft:nbt_path`
+						- `int` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `float` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `short` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `long` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `double` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+						- `byte` / `literal`
+							- `scale` / `argument` / `brigadier:double`
+	- `positioned` / `literal`
+		- `pos` / `argument` / `minecraft:vec3`
+		- `as` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+	- `rotated` / `literal`
+		- `rot` / `argument` / `minecraft:rotation`
+		- `as` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+	- `facing` / `literal`
+		- `entity` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `anchor` / `argument` / `minecraft:entity_anchor`
+		- `pos` / `argument` / `minecraft:vec3`
+	- `align` / `literal`
+		- `axes` / `argument` / `minecraft:swizzle`
+	- `anchored` / `literal`
+		- `anchor` / `argument` / `minecraft:entity_anchor`
+	- `in` / `literal`
+		- `dimension` / `argument` / `minecraft:dimension`
+# `bossbar` Command
+	- `add` / `literal`
+		- `id` / `argument` / `minecraft:resource_location`
+			- `name` / `argument` / `minecraft:component`
+	- `remove` / `literal`
+		- `id` / `argument` / `minecraft:resource_location`
+	- `list` / `literal`
+	- `set` / `literal`
+		- `id` / `argument` / `minecraft:resource_location`
+			- `name` / `literal`
+				- `name` / `argument` / `minecraft:component`
+			- `color` / `literal`
+				- `pink` / `literal`
+				- `blue` / `literal`
+				- `red` / `literal`
+				- `green` / `literal`
+				- `yellow` / `literal`
+				- `purple` / `literal`
+				- `white` / `literal`
+			- `style` / `literal`
+				- `progress` / `literal`
+				- `notched_6` / `literal`
+				- `notched_10` / `literal`
+				- `notched_12` / `literal`
+				- `notched_20` / `literal`
+			- `value` / `literal`
+				- `value` / `argument` / `brigadier:integer`
+			- `max` / `literal`
+				- `max` / `argument` / `brigadier:integer`
+			- `visible` / `literal`
+				- `visible` / `argument` / `brigadier:bool`
+			- `players` / `literal`
+				- `targets` / `argument` / `minecraft:entity`
+	- `get` / `literal`
+		- `id` / `argument` / `minecraft:resource_location`
+			- `value` / `literal`
+			- `max` / `literal`
+			- `visible` / `literal`
+			- `players` / `literal`
+# `clear` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `item` / `argument` / `minecraft:item_predicate`
+			- `maxCount` / `argument` / `brigadier:integer`
+# `clone` Command
+	- `begin` / `argument` / `minecraft:block_pos`
+		- `end` / `argument` / `minecraft:block_pos`
+			- `destination` / `argument` / `minecraft:block_pos`
+				- `replace` / `literal`
+					- `force` / `literal`
+					- `move` / `literal`
+					- `normal` / `literal`
+				- `masked` / `literal`
+					- `force` / `literal`
+					- `move` / `literal`
+					- `normal` / `literal`
+				- `filtered` / `literal`
+					- `filter` / `argument` / `minecraft:block_predicate`
+						- `force` / `literal`
+						- `move` / `literal`
+						- `normal` / `literal`
+# `data` Command
+	- `merge` / `literal`
+		- `entity` / `literal`
+			- `target` / `argument` / `minecraft:entity`
+				- `nbt` / `argument` / `minecraft:nbt_compound_tag`
+		- `block` / `literal`
+			- `targetPos` / `argument` / `minecraft:block_pos`
+				- `nbt` / `argument` / `minecraft:nbt_compound_tag`
+		- `storage` / `literal`
+			- `target` / `argument` / `minecraft:resource_location`
+				- `nbt` / `argument` / `minecraft:nbt_compound_tag`
+	- `get` / `literal`
+		- `entity` / `literal`
+			- `target` / `argument` / `minecraft:entity`
+				- `path` / `argument` / `minecraft:nbt_path`
+					- `scale` / `argument` / `brigadier:double`
+		- `block` / `literal`
+			- `targetPos` / `argument` / `minecraft:block_pos`
+				- `path` / `argument` / `minecraft:nbt_path`
+					- `scale` / `argument` / `brigadier:double`
+		- `storage` / `literal`
+			- `target` / `argument` / `minecraft:resource_location`
+				- `path` / `argument` / `minecraft:nbt_path`
+					- `scale` / `argument` / `brigadier:double`
+	- `remove` / `literal`
+		- `entity` / `literal`
+			- `target` / `argument` / `minecraft:entity`
+				- `path` / `argument` / `minecraft:nbt_path`
+		- `block` / `literal`
+			- `targetPos` / `argument` / `minecraft:block_pos`
+				- `path` / `argument` / `minecraft:nbt_path`
+		- `storage` / `literal`
+			- `target` / `argument` / `minecraft:resource_location`
+				- `path` / `argument` / `minecraft:nbt_path`
+	- `modify` / `literal`
+		- `entity` / `literal`
+			- `target` / `argument` / `minecraft:entity`
+				- `targetPath` / `argument` / `minecraft:nbt_path`
+					- `insert` / `literal`
+						- `index` / `argument` / `brigadier:integer`
+							- `from` / `literal`
+								- `entity` / `literal`
+									- `source` / `argument` / `minecraft:entity`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `block` / `literal`
+									- `sourcePos` / `argument` / `minecraft:block_pos`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `storage` / `literal`
+									- `source` / `argument` / `minecraft:resource_location`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `value` / `literal`
+								- `value` / `argument` / `minecraft:nbt_tag`
+					- `prepend` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `append` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `set` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `merge` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+		- `block` / `literal`
+			- `targetPos` / `argument` / `minecraft:block_pos`
+				- `targetPath` / `argument` / `minecraft:nbt_path`
+					- `insert` / `literal`
+						- `index` / `argument` / `brigadier:integer`
+							- `from` / `literal`
+								- `entity` / `literal`
+									- `source` / `argument` / `minecraft:entity`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `block` / `literal`
+									- `sourcePos` / `argument` / `minecraft:block_pos`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `storage` / `literal`
+									- `source` / `argument` / `minecraft:resource_location`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `value` / `literal`
+								- `value` / `argument` / `minecraft:nbt_tag`
+					- `prepend` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `append` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `set` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `merge` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+		- `storage` / `literal`
+			- `target` / `argument` / `minecraft:resource_location`
+				- `targetPath` / `argument` / `minecraft:nbt_path`
+					- `insert` / `literal`
+						- `index` / `argument` / `brigadier:integer`
+							- `from` / `literal`
+								- `entity` / `literal`
+									- `source` / `argument` / `minecraft:entity`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `block` / `literal`
+									- `sourcePos` / `argument` / `minecraft:block_pos`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+								- `storage` / `literal`
+									- `source` / `argument` / `minecraft:resource_location`
+										- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `value` / `literal`
+								- `value` / `argument` / `minecraft:nbt_tag`
+					- `prepend` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `append` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `set` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+					- `merge` / `literal`
+						- `from` / `literal`
+							- `entity` / `literal`
+								- `source` / `argument` / `minecraft:entity`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `block` / `literal`
+								- `sourcePos` / `argument` / `minecraft:block_pos`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+							- `storage` / `literal`
+								- `source` / `argument` / `minecraft:resource_location`
+									- `sourcePath` / `argument` / `minecraft:nbt_path`
+						- `value` / `literal`
+							- `value` / `argument` / `minecraft:nbt_tag`
+# `datapack` Command
+	- `enable` / `literal`
+		- `name` / `argument` / `minecraft:word`
+			- `after` / `literal`
+				- `existing` / `argument` / `minecraft:word`
+			- `before` / `literal`
+				- `existing` / `argument` / `minecraft:word`
+			- `last` / `literal`
+			- `first` / `literal`
+	- `disable` / `literal`
+		- `name` / `argument` / `minecraft:word`
+	- `list` / `literal`
+		- `available` / `literal`
+		- `enabled` / `literal`
+# `debug` Command
+	- `start` / `literal`
+	- `stop` / `literal`
+	- `function` / `literal`
+		- `name` / `argument` / `minecraft:function`
+# `defaultgamemode` Command
+	- `survival` / `literal`
+	- `creative` / `literal`
+	- `adventure` / `literal`
+	- `spectator` / `literal`
+# `difficulty` Command
+	- `peaceful` / `literal`
+	- `easy` / `literal`
+	- `normal` / `literal`
+	- `hard` / `literal`
+# `effect` Command
+	- `clear` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `effect` / `argument` / `minecraft:mob_effect`
+	- `give` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `effect` / `argument` / `minecraft:mob_effect`
+				- `seconds` / `argument` / `brigadier:integer`
+					- `amplifier` / `argument` / `brigadier:integer`
+						- `hideParticles` / `argument` / `brigadier:bool`
+# `me` Command
+	- `action` / `argument` / `minecraft:message`
+# `enchant` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `enchantment` / `argument` / `minecraft:item_enchantment`
+			- `level` / `argument` / `brigadier:integer`
+# `experience` Command
+	- `add` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `amount` / `argument` / `brigadier:integer`
+				- `points` / `literal`
+				- `levels` / `literal`
+	- `set` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `amount` / `argument` / `brigadier:integer`
+				- `points` / `literal`
+				- `levels` / `literal`
+	- `query` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `points` / `literal`
+			- `levels` / `literal`
+# `xp` Command
+# `fill` Command
+	- `from` / `argument` / `minecraft:block_pos`
+		- `to` / `argument` / `minecraft:block_pos`
+			- `block` / `argument` / `minecraft:block_state`
+				- `replace` / `literal`
+					- `filter` / `argument` / `minecraft:block_predicate`
+				- `keep` / `literal`
+				- `outline` / `literal`
+				- `hollow` / `literal`
+				- `destroy` / `literal`
+# `forceload` Command
+	- `add` / `literal`
+		- `from` / `argument` / `minecraft:column_pos`
+			- `to` / `argument` / `minecraft:column_pos`
+	- `remove` / `literal`
+		- `from` / `argument` / `minecraft:column_pos`
+			- `to` / `argument` / `minecraft:column_pos`
+		- `all` / `literal`
+	- `query` / `literal`
+		- `pos` / `argument` / `minecraft:column_pos`
+# `function` Command
+	- `name` / `argument` / `minecraft:function`
+# `gamemode` Command
+	- `survival` / `literal`
+		- `target` / `argument` / `minecraft:entity`
+	- `creative` / `literal`
+		- `target` / `argument` / `minecraft:entity`
+	- `adventure` / `literal`
+		- `target` / `argument` / `minecraft:entity`
+	- `spectator` / `literal`
+		- `target` / `argument` / `minecraft:entity`
+# `gamerule` Command
+	- `announceAdvancements` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `commandBlockOutput` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `disableElytraMovementCheck` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `disableRaids` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doDaylightCycle` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doEntityDrops` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doFireTick` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doImmediateRespawn` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doInsomnia` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doLimitedCrafting` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doMobLoot` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doMobSpawning` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doPatrolSpawning` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doTileDrops` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doTraderSpawning` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doWardenSpawning` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `doWeatherCycle` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `drowningDamage` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `fallDamage` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `fireDamage` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `forgiveDeadPlayers` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `freezeDamage` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `keepInventory` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `logAdminCommands` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `maxCommandChainLength` / `literal`
+		- `value` / `argument` / `brigadier:integer`
+	- `maxEntityCramming` / `literal`
+		- `value` / `argument` / `brigadier:integer`
+	- `mobGriefing` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `naturalRegeneration` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `playersSleepingPercentage` / `literal`
+		- `value` / `argument` / `brigadier:integer`
+	- `randomTickSpeed` / `literal`
+		- `value` / `argument` / `brigadier:integer`
+	- `reducedDebugInfo` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `sendCommandFeedback` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `showDeathMessages` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `spawnRadius` / `literal`
+		- `value` / `argument` / `brigadier:integer`
+	- `spectatorsGenerateChunks` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+	- `universalAnger` / `literal`
+		- `value` / `argument` / `brigadier:bool`
+# `give` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `item` / `argument` / `minecraft:item_stack`
+			- `count` / `argument` / `brigadier:integer`
+# `help` Command
+	- `command` / `argument` / `minecraft:word`
+# `item` Command
+	- `replace` / `literal`
+		- `block` / `literal`
+			- `pos` / `argument` / `minecraft:block_pos`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `with` / `literal`
+						- `item` / `argument` / `minecraft:item_stack`
+							- `count` / `argument` / `brigadier:integer`
+					- `from` / `literal`
+						- `block` / `literal`
+							- `source` / `argument` / `minecraft:block_pos`
+								- `sourceSlot` / `argument` / `minecraft:item_slot`
+									- `modifier` / `argument` / `minecraft:resource_location`
+						- `entity` / `literal`
+							- `source` / `argument` / `minecraft:entity`
+								- `sourceSlot` / `argument` / `minecraft:item_slot`
+									- `modifier` / `argument` / `minecraft:resource_location`
+		- `entity` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `with` / `literal`
+						- `item` / `argument` / `minecraft:item_stack`
+							- `count` / `argument` / `brigadier:integer`
+					- `from` / `literal`
+						- `block` / `literal`
+							- `source` / `argument` / `minecraft:block_pos`
+								- `sourceSlot` / `argument` / `minecraft:item_slot`
+									- `modifier` / `argument` / `minecraft:resource_location`
+						- `entity` / `literal`
+							- `source` / `argument` / `minecraft:entity`
+								- `sourceSlot` / `argument` / `minecraft:item_slot`
+									- `modifier` / `argument` / `minecraft:resource_location`
+	- `modify` / `literal`
+		- `block` / `literal`
+			- `pos` / `argument` / `minecraft:block_pos`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `modifier` / `argument` / `minecraft:resource_location`
+		- `entity` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `modifier` / `argument` / `minecraft:resource_location`
+# `kick` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `reason` / `argument` / `minecraft:message`
+# `kill` Command
+	- `targets` / `argument` / `minecraft:entity`
+# `list` Command
+	- `uuids` / `literal`
+# `locate` Command
+	- `structure` / `literal`
+		- `structure` / `argument` / `null`
+	- `biome` / `literal`
+		- `biome` / `argument` / `null`
+	- `poi` / `literal`
+		- `poi` / `argument` / `null`
+# `loot` Command
+	- `replace` / `literal`
+		- `entity` / `literal`
+			- `entities` / `argument` / `minecraft:entity`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `fish` / `literal`
+						- `loot_table` / `argument` / `minecraft:resource_location`
+							- `pos` / `argument` / `minecraft:block_pos`
+								- `tool` / `argument` / `minecraft:item_stack`
+								- `mainhand` / `literal`
+								- `offhand` / `literal`
+					- `loot` / `literal`
+						- `loot_table` / `argument` / `minecraft:resource_location`
+					- `kill` / `literal`
+						- `target` / `argument` / `minecraft:entity`
+					- `mine` / `literal`
+						- `pos` / `argument` / `minecraft:block_pos`
+							- `tool` / `argument` / `minecraft:item_stack`
+							- `mainhand` / `literal`
+							- `offhand` / `literal`
+					- `count` / `argument` / `brigadier:integer`
+						- `fish` / `literal`
+							- `loot_table` / `argument` / `minecraft:resource_location`
+								- `pos` / `argument` / `minecraft:block_pos`
+									- `tool` / `argument` / `minecraft:item_stack`
+									- `mainhand` / `literal`
+									- `offhand` / `literal`
+						- `loot` / `literal`
+							- `loot_table` / `argument` / `minecraft:resource_location`
+						- `kill` / `literal`
+							- `target` / `argument` / `minecraft:entity`
+						- `mine` / `literal`
+							- `pos` / `argument` / `minecraft:block_pos`
+								- `tool` / `argument` / `minecraft:item_stack`
+								- `mainhand` / `literal`
+								- `offhand` / `literal`
+		- `block` / `literal`
+			- `targetPos` / `argument` / `minecraft:block_pos`
+				- `slot` / `argument` / `minecraft:item_slot`
+					- `fish` / `literal`
+						- `loot_table` / `argument` / `minecraft:resource_location`
+							- `pos` / `argument` / `minecraft:block_pos`
+								- `tool` / `argument` / `minecraft:item_stack`
+								- `mainhand` / `literal`
+								- `offhand` / `literal`
+					- `loot` / `literal`
+						- `loot_table` / `argument` / `minecraft:resource_location`
+					- `kill` / `literal`
+						- `target` / `argument` / `minecraft:entity`
+					- `mine` / `literal`
+						- `pos` / `argument` / `minecraft:block_pos`
+							- `tool` / `argument` / `minecraft:item_stack`
+							- `mainhand` / `literal`
+							- `offhand` / `literal`
+					- `count` / `argument` / `brigadier:integer`
+						- `fish` / `literal`
+							- `loot_table` / `argument` / `minecraft:resource_location`
+								- `pos` / `argument` / `minecraft:block_pos`
+									- `tool` / `argument` / `minecraft:item_stack`
+									- `mainhand` / `literal`
+									- `offhand` / `literal`
+						- `loot` / `literal`
+							- `loot_table` / `argument` / `minecraft:resource_location`
+						- `kill` / `literal`
+							- `target` / `argument` / `minecraft:entity`
+						- `mine` / `literal`
+							- `pos` / `argument` / `minecraft:block_pos`
+								- `tool` / `argument` / `minecraft:item_stack`
+								- `mainhand` / `literal`
+								- `offhand` / `literal`
+	- `insert` / `literal`
+		- `targetPos` / `argument` / `minecraft:block_pos`
+			- `fish` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+					- `pos` / `argument` / `minecraft:block_pos`
+						- `tool` / `argument` / `minecraft:item_stack`
+						- `mainhand` / `literal`
+						- `offhand` / `literal`
+			- `loot` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+			- `kill` / `literal`
+				- `target` / `argument` / `minecraft:entity`
+			- `mine` / `literal`
+				- `pos` / `argument` / `minecraft:block_pos`
+					- `tool` / `argument` / `minecraft:item_stack`
+					- `mainhand` / `literal`
+					- `offhand` / `literal`
+	- `give` / `literal`
+		- `players` / `argument` / `minecraft:entity`
+			- `fish` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+					- `pos` / `argument` / `minecraft:block_pos`
+						- `tool` / `argument` / `minecraft:item_stack`
+						- `mainhand` / `literal`
+						- `offhand` / `literal`
+			- `loot` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+			- `kill` / `literal`
+				- `target` / `argument` / `minecraft:entity`
+			- `mine` / `literal`
+				- `pos` / `argument` / `minecraft:block_pos`
+					- `tool` / `argument` / `minecraft:item_stack`
+					- `mainhand` / `literal`
+					- `offhand` / `literal`
+	- `spawn` / `literal`
+		- `targetPos` / `argument` / `minecraft:vec3`
+			- `fish` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+					- `pos` / `argument` / `minecraft:block_pos`
+						- `tool` / `argument` / `minecraft:item_stack`
+						- `mainhand` / `literal`
+						- `offhand` / `literal`
+			- `loot` / `literal`
+				- `loot_table` / `argument` / `minecraft:resource_location`
+			- `kill` / `literal`
+				- `target` / `argument` / `minecraft:entity`
+			- `mine` / `literal`
+				- `pos` / `argument` / `minecraft:block_pos`
+					- `tool` / `argument` / `minecraft:item_stack`
+					- `mainhand` / `literal`
+					- `offhand` / `literal`
+# `msg` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `message` / `argument` / `minecraft:message`
+# `tell` Command
+# `w` Command
+# `particle` Command
+	- `name` / `argument` / `minecraft:particle`
+		- `pos` / `argument` / `minecraft:vec3`
+			- `delta` / `argument` / `minecraft:vec3`
+				- `speed` / `argument` / `brigadier:float`
+					- `count` / `argument` / `brigadier:integer`
+						- `force` / `literal`
+							- `viewers` / `argument` / `minecraft:entity`
+						- `normal` / `literal`
+							- `viewers` / `argument` / `minecraft:entity`
+# `place` Command
+	- `feature` / `literal`
+		- `feature` / `argument` / `null`
+			- `pos` / `argument` / `minecraft:block_pos`
+	- `jigsaw` / `literal`
+		- `pool` / `argument` / `null`
+			- `target` / `argument` / `minecraft:resource_location`
+				- `max_depth` / `argument` / `brigadier:integer`
+					- `position` / `argument` / `minecraft:block_pos`
+	- `structure` / `literal`
+		- `structure` / `argument` / `null`
+			- `pos` / `argument` / `minecraft:block_pos`
+	- `template` / `literal`
+		- `template` / `argument` / `minecraft:resource_location`
+			- `pos` / `argument` / `minecraft:block_pos`
+				- `rotation` / `argument` / `minecraft:template_rotation`
+					- `mirror` / `argument` / `minecraft:template_mirror`
+						- `integrity` / `argument` / `brigadier:float`
+							- `seed` / `argument` / `brigadier:integer`
+# `playsound` Command
+	- `sound` / `argument` / `minecraft:resource_location`
+		- `master` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `music` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `record` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `weather` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `block` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `hostile` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `neutral` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `player` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `ambient` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+		- `voice` / `literal`
+			- `targets` / `argument` / `minecraft:entity`
+				- `pos` / `argument` / `minecraft:vec3`
+					- `volume` / `argument` / `brigadier:float`
+						- `pitch` / `argument` / `brigadier:float`
+							- `minVolume` / `argument` / `brigadier:float`
+# `reload` Command
+# `recipe` Command
+	- `give` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `recipe` / `argument` / `minecraft:resource_location`
+			- `*` / `literal`
+	- `take` / `literal`
+		- `targets` / `argument` / `minecraft:entity`
+			- `recipe` / `argument` / `minecraft:resource_location`
+			- `*` / `literal`
+# `say` Command
+	- `message` / `argument` / `minecraft:message`
+# `schedule` Command
+	- `function` / `literal`
+		- `function` / `argument` / `minecraft:function`
+			- `time` / `argument` / `minecraft:time`
+				- `append` / `literal`
+				- `replace` / `literal`
+	- `clear` / `literal`
+		- `function` / `argument` / `minecraft:word`
+# `scoreboard` Command
+	- `objectives` / `literal`
+		- `list` / `literal`
+		- `add` / `literal`
+			- `objective` / `argument` / `minecraft:word`
+				- `criteria` / `argument` / `minecraft:objective_criteria`
+					- `displayName` / `argument` / `minecraft:component`
+		- `modify` / `literal`
+			- `objective` / `argument` / `minecraft:objective`
+				- `displayname` / `literal`
+					- `displayName` / `argument` / `minecraft:component`
+				- `rendertype` / `literal`
+					- `integer` / `literal`
+					- `hearts` / `literal`
+		- `remove` / `literal`
+			- `objective` / `argument` / `minecraft:objective`
+		- `setdisplay` / `literal`
+			- `slot` / `argument` / `minecraft:scoreboard_slot`
+				- `objective` / `argument` / `minecraft:objective`
+	- `players` / `literal`
+		- `list` / `literal`
+			- `target` / `argument` / `minecraft:score_holder`
+		- `set` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+					- `score` / `argument` / `brigadier:integer`
+		- `get` / `literal`
+			- `target` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+		- `add` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+					- `score` / `argument` / `brigadier:integer`
+		- `remove` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+					- `score` / `argument` / `brigadier:integer`
+		- `reset` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+		- `enable` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `objective` / `argument` / `minecraft:objective`
+		- `operation` / `literal`
+			- `targets` / `argument` / `minecraft:score_holder`
+				- `targetObjective` / `argument` / `minecraft:objective`
+					- `operation` / `argument` / `minecraft:operation`
+						- `source` / `argument` / `minecraft:score_holder`
+							- `sourceObjective` / `argument` / `minecraft:objective`
+# `seed` Command
+# `setblock` Command
+	- `pos` / `argument` / `minecraft:block_pos`
+		- `block` / `argument` / `minecraft:block_state`
+			- `destroy` / `literal`
+			- `keep` / `literal`
+			- `replace` / `literal`
+# `spawnpoint` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `pos` / `argument` / `minecraft:block_pos`
+			- `angle` / `argument` / `minecraft:angle`
+# `setworldspawn` Command
+	- `pos` / `argument` / `minecraft:block_pos`
+		- `angle` / `argument` / `minecraft:angle`
+# `spectate` Command
+	- `target` / `argument` / `minecraft:entity`
+		- `player` / `argument` / `minecraft:entity`
+# `spreadplayers` Command
+	- `center` / `argument` / `minecraft:vec2`
+		- `spreadDistance` / `argument` / `brigadier:float`
+			- `maxRange` / `argument` / `brigadier:float`
+				- `respectTeams` / `argument` / `brigadier:bool`
+					- `targets` / `argument` / `minecraft:entity`
+				- `under` / `literal`
+					- `maxHeight` / `argument` / `brigadier:integer`
+						- `respectTeams` / `argument` / `brigadier:bool`
+							- `targets` / `argument` / `minecraft:entity`
+# `stopsound` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `*` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `master` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `music` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `record` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `weather` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `block` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `hostile` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `neutral` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `player` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `ambient` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+		- `voice` / `literal`
+			- `sound` / `argument` / `minecraft:resource_location`
+# `summon` Command
+	- `entity` / `argument` / `minecraft:entity_summon`
+		- `pos` / `argument` / `minecraft:vec3`
+			- `nbt` / `argument` / `minecraft:nbt_compound_tag`
+# `tag` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `add` / `literal`
+			- `name` / `argument` / `minecraft:word`
+		- `remove` / `literal`
+			- `name` / `argument` / `minecraft:word`
+		- `list` / `literal`
+# `team` Command
+	- `list` / `literal`
+		- `team` / `argument` / `minecraft:team`
+	- `add` / `literal`
+		- `team` / `argument` / `minecraft:word`
+			- `displayName` / `argument` / `minecraft:component`
+	- `remove` / `literal`
+		- `team` / `argument` / `minecraft:team`
+	- `empty` / `literal`
+		- `team` / `argument` / `minecraft:team`
+	- `join` / `literal`
+		- `team` / `argument` / `minecraft:team`
+			- `members` / `argument` / `minecraft:score_holder`
+	- `leave` / `literal`
+		- `members` / `argument` / `minecraft:score_holder`
+	- `modify` / `literal`
+		- `team` / `argument` / `minecraft:team`
+			- `displayName` / `literal`
+				- `displayName` / `argument` / `minecraft:component`
+			- `color` / `literal`
+				- `value` / `argument` / `minecraft:color`
+			- `friendlyFire` / `literal`
+				- `allowed` / `argument` / `brigadier:bool`
+			- `seeFriendlyInvisibles` / `literal`
+				- `allowed` / `argument` / `brigadier:bool`
+			- `nametagVisibility` / `literal`
+				- `never` / `literal`
+				- `hideForOtherTeams` / `literal`
+				- `hideForOwnTeam` / `literal`
+				- `always` / `literal`
+			- `deathMessageVisibility` / `literal`
+				- `never` / `literal`
+				- `hideForOtherTeams` / `literal`
+				- `hideForOwnTeam` / `literal`
+				- `always` / `literal`
+			- `collisionRule` / `literal`
+				- `never` / `literal`
+				- `pushOwnTeam` / `literal`
+				- `pushOtherTeams` / `literal`
+				- `always` / `literal`
+			- `prefix` / `literal`
+				- `prefix` / `argument` / `minecraft:component`
+			- `suffix` / `literal`
+				- `suffix` / `argument` / `minecraft:component`
+# `teammsg` Command
+	- `message` / `argument` / `minecraft:message`
+# `tm` Command
+# `teleport` Command
+	- `location` / `argument` / `minecraft:vec3`
+	- `destination` / `argument` / `minecraft:entity`
+	- `targets` / `argument` / `minecraft:entity`
+		- `location` / `argument` / `minecraft:vec3`
+			- `rotation` / `argument` / `minecraft:rotation`
+			- `facing` / `literal`
+				- `entity` / `literal`
+					- `facingEntity` / `argument` / `minecraft:entity`
+						- `facingAnchor` / `argument` / `minecraft:entity_anchor`
+				- `facingLocation` / `argument` / `minecraft:vec3`
+		- `destination` / `argument` / `minecraft:entity`
+# `tp` Command
+# `tellraw` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `message` / `argument` / `minecraft:component`
+# `time` Command
+	- `set` / `literal`
+		- `day` / `literal`
+		- `noon` / `literal`
+		- `night` / `literal`
+		- `midnight` / `literal`
+		- `time` / `argument` / `minecraft:time`
+	- `add` / `literal`
+		- `time` / `argument` / `minecraft:time`
+	- `query` / `literal`
+		- `daytime` / `literal`
+		- `gametime` / `literal`
+		- `day` / `literal`
+# `title` Command
+	- `targets` / `argument` / `minecraft:entity`
+		- `clear` / `literal`
+		- `reset` / `literal`
+		- `title` / `literal`
+			- `title` / `argument` / `minecraft:component`
+		- `subtitle` / `literal`
+			- `title` / `argument` / `minecraft:component`
+		- `actionbar` / `literal`
+			- `title` / `argument` / `minecraft:component`
+		- `times` / `literal`
+			- `fadeIn` / `argument` / `brigadier:integer`
+				- `stay` / `argument` / `brigadier:integer`
+					- `fadeOut` / `argument` / `brigadier:integer`
+# `trigger` Command
+	- `objective` / `argument` / `minecraft:objective`
+		- `add` / `literal`
+			- `value` / `argument` / `brigadier:integer`
+		- `set` / `literal`
+			- `value` / `argument` / `brigadier:integer`
+# `weather` Command
+	- `clear` / `literal`
+		- `duration` / `argument` / `brigadier:integer`
+	- `rain` / `literal`
+		- `duration` / `argument` / `brigadier:integer`
+	- `thunder` / `literal`
+		- `duration` / `argument` / `brigadier:integer`
+# `worldborder` Command
+	- `add` / `literal`
+		- `distance` / `argument` / `brigadier:double`
+			- `time` / `argument` / `brigadier:integer`
+	- `set` / `literal`
+		- `distance` / `argument` / `brigadier:double`
+			- `time` / `argument` / `brigadier:integer`
+	- `center` / `literal`
+		- `pos` / `argument` / `minecraft:vec2`
+	- `damage` / `literal`
+		- `amount` / `literal`
+			- `damagePerBlock` / `argument` / `brigadier:float`
+		- `buffer` / `literal`
+			- `distance` / `argument` / `brigadier:float`
+	- `get` / `literal`
+	- `warning` / `literal`
+		- `distance` / `literal`
+			- `distance` / `argument` / `brigadier:integer`
+		- `time` / `literal`
+			- `time` / `argument` / `brigadier:integer`
+# `test` Command
+	- `runthis` / `literal`
+	- `runthese` / `literal`
+	- `runfailed` / `literal`
+		- `onlyRequiredTests` / `argument` / `brigadier:bool`
+			- `rotationSteps` / `argument` / `brigadier:integer`
+				- `testsPerRow` / `argument` / `brigadier:integer`
+	- `run` / `literal`
+		- `testName` / `argument` / `null`
+			- `rotationSteps` / `argument` / `brigadier:integer`
+	- `runall` / `literal`
+		- `testClassName` / `argument` / `null`
+			- `rotationSteps` / `argument` / `brigadier:integer`
+				- `testsPerRow` / `argument` / `brigadier:integer`
+		- `rotationSteps` / `argument` / `brigadier:integer`
+			- `testsPerRow` / `argument` / `brigadier:integer`
+	- `export` / `literal`
+		- `testName` / `argument` / `minecraft:word`
+	- `exportthis` / `literal`
+	- `import` / `literal`
+		- `testName` / `argument` / `minecraft:word`
+	- `pos` / `literal`
+		- `var` / `argument` / `minecraft:word`
+	- `create` / `literal`
+		- `testName` / `argument` / `minecraft:word`
+			- `width` / `argument` / `brigadier:integer`
+				- `height` / `argument` / `brigadier:integer`
+					- `depth` / `argument` / `brigadier:integer`
+	- `clearall` / `literal`
+		- `radius` / `argument` / `brigadier:integer`
+# `jfr` Command
+	- `start` / `literal`
+	- `stop` / `literal`
+# `publish` Command
+	- `port` / `argument` / `brigadier:integer`
