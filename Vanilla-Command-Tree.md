@@ -2,26 +2,26 @@
 - `grant` / `literal`
 - `targets` / `argument` / `minecraft:entity`
 - `only` / `literal`
-- `advancement` / `argument` / `minecraft:resource_location`
-- `criterion` / `argument` / `minecraft:word`
+- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
+- `criterion` / `argument` / `minecraft:word` / `suggestion_provider:true`
 - `from` / `literal`
-	- `advancement` / `argument` / `minecraft:resource_location`
+	- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `until` / `literal`
-		- `advancement` / `argument` / `minecraft:resource_location`
+		- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `through` / `literal`
-			- `advancement` / `argument` / `minecraft:resource_location`
+			- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `everything` / `literal`
 - `revoke` / `literal`
 	- `targets` / `argument` / `minecraft:entity`
 	- `only` / `literal`
-	- `advancement` / `argument` / `minecraft:resource_location`
-	- `criterion` / `argument` / `minecraft:word`
+	- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
+	- `criterion` / `argument` / `minecraft:word` / `suggestion_provider:true`
 	- `from` / `literal`
-		- `advancement` / `argument` / `minecraft:resource_location`
+		- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `until` / `literal`
-			- `advancement` / `argument` / `minecraft:resource_location`
+			- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `through` / `literal`
-				- `advancement` / `argument` / `minecraft:resource_location`
+				- `advancement` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `everything` / `literal`
 # `attribute` Command
 - `target` / `argument` / `minecraft:entity`
@@ -54,22 +54,22 @@
 - `pos` / `argument` / `minecraft:block_pos`
 - `block` / `argument` / `minecraft:block_predicate`
 - `score` / `literal`
-	- `target` / `argument` / `minecraft:score_holder`
+	- `target` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 	- `targetObjective` / `argument` / `minecraft:objective`
 	- `=` / `literal`
-	- `source` / `argument` / `minecraft:score_holder`
+	- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 	- `sourceObjective` / `argument` / `minecraft:objective`
 	- `<` / `literal`
-		- `source` / `argument` / `minecraft:score_holder`
+		- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 		- `sourceObjective` / `argument` / `minecraft:objective`
 		- `<=` / `literal`
-			- `source` / `argument` / `minecraft:score_holder`
+			- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 			- `sourceObjective` / `argument` / `minecraft:objective`
 			- `>` / `literal`
-				- `source` / `argument` / `minecraft:score_holder`
+				- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 				- `sourceObjective` / `argument` / `minecraft:objective`
 				- `>=` / `literal`
-					- `source` / `argument` / `minecraft:score_holder`
+					- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 					- `sourceObjective` / `argument` / `minecraft:objective`
 					- `matches` / `literal`
 						- `range` / `argument` / `minecraft:int_range`
@@ -82,7 +82,7 @@
 		- `entity` / `literal`
 			- `entities` / `argument` / `minecraft:entity`
 			- `predicate` / `literal`
-				- `predicate` / `argument` / `minecraft:resource_location`
+				- `predicate` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `data` / `literal`
 					- `entity` / `literal`
 					- `source` / `argument` / `minecraft:entity`
@@ -91,29 +91,29 @@
 						- `sourcePos` / `argument` / `minecraft:block_pos`
 						- `path` / `argument` / `minecraft:nbt_path`
 						- `storage` / `literal`
-							- `source` / `argument` / `minecraft:resource_location`
+							- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 							- `path` / `argument` / `minecraft:nbt_path`
 - `unless` / `literal`
 	- `block` / `literal`
 	- `pos` / `argument` / `minecraft:block_pos`
 	- `block` / `argument` / `minecraft:block_predicate`
 	- `score` / `literal`
-		- `target` / `argument` / `minecraft:score_holder`
+		- `target` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 		- `targetObjective` / `argument` / `minecraft:objective`
 		- `=` / `literal`
-		- `source` / `argument` / `minecraft:score_holder`
+		- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 		- `sourceObjective` / `argument` / `minecraft:objective`
 		- `<` / `literal`
-			- `source` / `argument` / `minecraft:score_holder`
+			- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 			- `sourceObjective` / `argument` / `minecraft:objective`
 			- `<=` / `literal`
-				- `source` / `argument` / `minecraft:score_holder`
+				- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 				- `sourceObjective` / `argument` / `minecraft:objective`
 				- `>` / `literal`
-					- `source` / `argument` / `minecraft:score_holder`
+					- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 					- `sourceObjective` / `argument` / `minecraft:objective`
 					- `>=` / `literal`
-						- `source` / `argument` / `minecraft:score_holder`
+						- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 						- `sourceObjective` / `argument` / `minecraft:objective`
 						- `matches` / `literal`
 							- `range` / `argument` / `minecraft:int_range`
@@ -126,7 +126,7 @@
 			- `entity` / `literal`
 				- `entities` / `argument` / `minecraft:entity`
 				- `predicate` / `literal`
-					- `predicate` / `argument` / `minecraft:resource_location`
+					- `predicate` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `data` / `literal`
 						- `entity` / `literal`
 						- `source` / `argument` / `minecraft:entity`
@@ -135,7 +135,7 @@
 							- `sourcePos` / `argument` / `minecraft:block_pos`
 							- `path` / `argument` / `minecraft:nbt_path`
 							- `storage` / `literal`
-								- `source` / `argument` / `minecraft:resource_location`
+								- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `path` / `argument` / `minecraft:nbt_path`
 	- `as` / `literal`
 		- `targets` / `argument` / `minecraft:entity`
@@ -144,10 +144,10 @@
 			- `store` / `literal`
 				- `result` / `literal`
 				- `score` / `literal`
-				- `targets` / `argument` / `minecraft:score_holder`
+				- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 				- `objective` / `argument` / `minecraft:objective`
 				- `bossbar` / `literal`
-					- `id` / `argument` / `minecraft:resource_location`
+					- `id` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `value` / `literal`
 					- `max` / `literal`
 					- `entity` / `literal`
@@ -181,7 +181,7 @@
 											- `byte` / `literal`
 												- `scale` / `argument` / `brigadier:double`
 							- `storage` / `literal`
-								- `target` / `argument` / `minecraft:resource_location`
+								- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `path` / `argument` / `minecraft:nbt_path`
 								- `int` / `literal`
 								- `scale` / `argument` / `brigadier:double`
@@ -197,10 +197,10 @@
 													- `scale` / `argument` / `brigadier:double`
 				- `success` / `literal`
 					- `score` / `literal`
-					- `targets` / `argument` / `minecraft:score_holder`
+					- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 					- `objective` / `argument` / `minecraft:objective`
 					- `bossbar` / `literal`
-						- `id` / `argument` / `minecraft:resource_location`
+						- `id` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 						- `value` / `literal`
 						- `max` / `literal`
 						- `entity` / `literal`
@@ -234,7 +234,7 @@
 												- `byte` / `literal`
 													- `scale` / `argument` / `brigadier:double`
 								- `storage` / `literal`
-									- `target` / `argument` / `minecraft:resource_location`
+									- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 									- `path` / `argument` / `minecraft:nbt_path`
 									- `int` / `literal`
 									- `scale` / `argument` / `brigadier:double`
@@ -272,10 +272,10 @@
 - `id` / `argument` / `minecraft:resource_location`
 - `name` / `argument` / `minecraft:component`
 - `remove` / `literal`
-	- `id` / `argument` / `minecraft:resource_location`
+	- `id` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `list` / `literal`
 		- `set` / `literal`
-		- `id` / `argument` / `minecraft:resource_location`
+		- `id` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `name` / `literal`
 		- `name` / `argument` / `minecraft:component`
 		- `color` / `literal`
@@ -301,7 +301,7 @@
 							- `players` / `literal`
 								- `targets` / `argument` / `minecraft:entity`
 		- `get` / `literal`
-			- `id` / `argument` / `minecraft:resource_location`
+			- `id` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `value` / `literal`
 			- `max` / `literal`
 			- `visible` / `literal`
@@ -336,7 +336,7 @@
 	- `targetPos` / `argument` / `minecraft:block_pos`
 	- `nbt` / `argument` / `minecraft:nbt_compound_tag`
 	- `storage` / `literal`
-		- `target` / `argument` / `minecraft:resource_location`
+		- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `nbt` / `argument` / `minecraft:nbt_compound_tag`
 - `get` / `literal`
 	- `entity` / `literal`
@@ -348,7 +348,7 @@
 		- `path` / `argument` / `minecraft:nbt_path`
 		- `scale` / `argument` / `brigadier:double`
 		- `storage` / `literal`
-			- `target` / `argument` / `minecraft:resource_location`
+			- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `path` / `argument` / `minecraft:nbt_path`
 			- `scale` / `argument` / `brigadier:double`
 	- `remove` / `literal`
@@ -359,7 +359,7 @@
 			- `targetPos` / `argument` / `minecraft:block_pos`
 			- `path` / `argument` / `minecraft:nbt_path`
 			- `storage` / `literal`
-				- `target` / `argument` / `minecraft:resource_location`
+				- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `path` / `argument` / `minecraft:nbt_path`
 		- `modify` / `literal`
 			- `entity` / `literal`
@@ -375,7 +375,7 @@
 				- `sourcePos` / `argument` / `minecraft:block_pos`
 				- `sourcePath` / `argument` / `minecraft:nbt_path`
 				- `storage` / `literal`
-					- `source` / `argument` / `minecraft:resource_location`
+					- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `sourcePath` / `argument` / `minecraft:nbt_path`
 			- `value` / `literal`
 				- `value` / `argument` / `minecraft:nbt_tag`
@@ -388,7 +388,7 @@
 					- `sourcePos` / `argument` / `minecraft:block_pos`
 					- `sourcePath` / `argument` / `minecraft:nbt_path`
 					- `storage` / `literal`
-						- `source` / `argument` / `minecraft:resource_location`
+						- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 						- `sourcePath` / `argument` / `minecraft:nbt_path`
 				- `value` / `literal`
 					- `value` / `argument` / `minecraft:nbt_tag`
@@ -401,7 +401,7 @@
 						- `sourcePos` / `argument` / `minecraft:block_pos`
 						- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `storage` / `literal`
-							- `source` / `argument` / `minecraft:resource_location`
+							- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 					- `value` / `literal`
 						- `value` / `argument` / `minecraft:nbt_tag`
@@ -414,7 +414,7 @@
 							- `sourcePos` / `argument` / `minecraft:block_pos`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `storage` / `literal`
-								- `source` / `argument` / `minecraft:resource_location`
+								- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `value` / `literal`
 							- `value` / `argument` / `minecraft:nbt_tag`
@@ -427,7 +427,7 @@
 								- `sourcePos` / `argument` / `minecraft:block_pos`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 								- `storage` / `literal`
-									- `source` / `argument` / `minecraft:resource_location`
+									- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 									- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `value` / `literal`
 								- `value` / `argument` / `minecraft:nbt_tag`
@@ -444,7 +444,7 @@
 					- `sourcePos` / `argument` / `minecraft:block_pos`
 					- `sourcePath` / `argument` / `minecraft:nbt_path`
 					- `storage` / `literal`
-						- `source` / `argument` / `minecraft:resource_location`
+						- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 						- `sourcePath` / `argument` / `minecraft:nbt_path`
 				- `value` / `literal`
 					- `value` / `argument` / `minecraft:nbt_tag`
@@ -457,7 +457,7 @@
 						- `sourcePos` / `argument` / `minecraft:block_pos`
 						- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `storage` / `literal`
-							- `source` / `argument` / `minecraft:resource_location`
+							- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 					- `value` / `literal`
 						- `value` / `argument` / `minecraft:nbt_tag`
@@ -470,7 +470,7 @@
 							- `sourcePos` / `argument` / `minecraft:block_pos`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `storage` / `literal`
-								- `source` / `argument` / `minecraft:resource_location`
+								- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `value` / `literal`
 							- `value` / `argument` / `minecraft:nbt_tag`
@@ -483,7 +483,7 @@
 								- `sourcePos` / `argument` / `minecraft:block_pos`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 								- `storage` / `literal`
-									- `source` / `argument` / `minecraft:resource_location`
+									- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 									- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `value` / `literal`
 								- `value` / `argument` / `minecraft:nbt_tag`
@@ -496,12 +496,12 @@
 									- `sourcePos` / `argument` / `minecraft:block_pos`
 									- `sourcePath` / `argument` / `minecraft:nbt_path`
 									- `storage` / `literal`
-										- `source` / `argument` / `minecraft:resource_location`
+										- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 										- `sourcePath` / `argument` / `minecraft:nbt_path`
 								- `value` / `literal`
 									- `value` / `argument` / `minecraft:nbt_tag`
 				- `storage` / `literal`
-					- `target` / `argument` / `minecraft:resource_location`
+					- `target` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `targetPath` / `argument` / `minecraft:nbt_path`
 					- `insert` / `literal`
 					- `index` / `argument` / `brigadier:integer`
@@ -513,7 +513,7 @@
 						- `sourcePos` / `argument` / `minecraft:block_pos`
 						- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `storage` / `literal`
-							- `source` / `argument` / `minecraft:resource_location`
+							- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 					- `value` / `literal`
 						- `value` / `argument` / `minecraft:nbt_tag`
@@ -526,7 +526,7 @@
 							- `sourcePos` / `argument` / `minecraft:block_pos`
 							- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `storage` / `literal`
-								- `source` / `argument` / `minecraft:resource_location`
+								- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 						- `value` / `literal`
 							- `value` / `argument` / `minecraft:nbt_tag`
@@ -539,7 +539,7 @@
 								- `sourcePos` / `argument` / `minecraft:block_pos`
 								- `sourcePath` / `argument` / `minecraft:nbt_path`
 								- `storage` / `literal`
-									- `source` / `argument` / `minecraft:resource_location`
+									- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 									- `sourcePath` / `argument` / `minecraft:nbt_path`
 							- `value` / `literal`
 								- `value` / `argument` / `minecraft:nbt_tag`
@@ -552,7 +552,7 @@
 									- `sourcePos` / `argument` / `minecraft:block_pos`
 									- `sourcePath` / `argument` / `minecraft:nbt_path`
 									- `storage` / `literal`
-										- `source` / `argument` / `minecraft:resource_location`
+										- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 										- `sourcePath` / `argument` / `minecraft:nbt_path`
 								- `value` / `literal`
 									- `value` / `argument` / `minecraft:nbt_tag`
@@ -565,21 +565,21 @@
 										- `sourcePos` / `argument` / `minecraft:block_pos`
 										- `sourcePath` / `argument` / `minecraft:nbt_path`
 										- `storage` / `literal`
-											- `source` / `argument` / `minecraft:resource_location`
+											- `source` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 											- `sourcePath` / `argument` / `minecraft:nbt_path`
 									- `value` / `literal`
 										- `value` / `argument` / `minecraft:nbt_tag`
 # `datapack` Command
 - `enable` / `literal`
-- `name` / `argument` / `minecraft:word`
+- `name` / `argument` / `minecraft:word` / `suggestion_provider:true`
 - `after` / `literal`
-- `existing` / `argument` / `minecraft:word`
+- `existing` / `argument` / `minecraft:word` / `suggestion_provider:true`
 - `before` / `literal`
-	- `existing` / `argument` / `minecraft:word`
+	- `existing` / `argument` / `minecraft:word` / `suggestion_provider:true`
 	- `last` / `literal`
 		- `first` / `literal`
 - `disable` / `literal`
-	- `name` / `argument` / `minecraft:word`
+	- `name` / `argument` / `minecraft:word` / `suggestion_provider:true`
 	- `list` / `literal`
 		- `available` / `literal`
 		- `enabled` / `literal`
@@ -587,7 +587,7 @@
 - `start` / `literal`
 - `stop` / `literal`
 - `function` / `literal`
-- `name` / `argument` / `minecraft:function`
+- `name` / `argument` / `minecraft:function` / `suggestion_provider:true`
 # `defaultgamemode` Command
 - `survival` / `literal`
 - `creative` / `literal`
@@ -651,7 +651,7 @@
 	- `query` / `literal`
 		- `pos` / `argument` / `minecraft:column_pos`
 # `function` Command
-- `name` / `argument` / `minecraft:function`
+- `name` / `argument` / `minecraft:function` / `suggestion_provider:true`
 # `gamemode` Command
 - `survival` / `literal`
 - `target` / `argument` / `minecraft:entity`
@@ -752,11 +752,11 @@
 	- `block` / `literal`
 	- `source` / `argument` / `minecraft:block_pos`
 	- `sourceSlot` / `argument` / `minecraft:item_slot`
-	- `modifier` / `argument` / `minecraft:resource_location`
+	- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `entity` / `literal`
 		- `source` / `argument` / `minecraft:entity`
 		- `sourceSlot` / `argument` / `minecraft:item_slot`
-		- `modifier` / `argument` / `minecraft:resource_location`
+		- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `entity` / `literal`
 	- `targets` / `argument` / `minecraft:entity`
 	- `slot` / `argument` / `minecraft:item_slot`
@@ -767,20 +767,20 @@
 		- `block` / `literal`
 		- `source` / `argument` / `minecraft:block_pos`
 		- `sourceSlot` / `argument` / `minecraft:item_slot`
-		- `modifier` / `argument` / `minecraft:resource_location`
+		- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `entity` / `literal`
 			- `source` / `argument` / `minecraft:entity`
 			- `sourceSlot` / `argument` / `minecraft:item_slot`
-			- `modifier` / `argument` / `minecraft:resource_location`
+			- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `modify` / `literal`
 	- `block` / `literal`
 	- `pos` / `argument` / `minecraft:block_pos`
 	- `slot` / `argument` / `minecraft:item_slot`
-	- `modifier` / `argument` / `minecraft:resource_location`
+	- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `entity` / `literal`
 		- `targets` / `argument` / `minecraft:entity`
 		- `slot` / `argument` / `minecraft:item_slot`
-		- `modifier` / `argument` / `minecraft:resource_location`
+		- `modifier` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 # `kick` Command
 - `targets` / `argument` / `minecraft:entity`
 - `reason` / `argument` / `minecraft:message`
@@ -801,13 +801,13 @@
 - `entities` / `argument` / `minecraft:entity`
 - `slot` / `argument` / `minecraft:item_slot`
 - `fish` / `literal`
-- `loot_table` / `argument` / `minecraft:resource_location`
+- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `pos` / `argument` / `minecraft:block_pos`
 - `tool` / `argument` / `minecraft:item_stack`
 - `mainhand` / `literal`
 - `offhand` / `literal`
 - `loot` / `literal`
-	- `loot_table` / `argument` / `minecraft:resource_location`
+	- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `kill` / `literal`
 		- `target` / `argument` / `minecraft:entity`
 		- `mine` / `literal`
@@ -817,13 +817,13 @@
 			- `offhand` / `literal`
 			- `count` / `argument` / `brigadier:integer`
 				- `fish` / `literal`
-				- `loot_table` / `argument` / `minecraft:resource_location`
+				- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `pos` / `argument` / `minecraft:block_pos`
 				- `tool` / `argument` / `minecraft:item_stack`
 				- `mainhand` / `literal`
 				- `offhand` / `literal`
 				- `loot` / `literal`
-					- `loot_table` / `argument` / `minecraft:resource_location`
+					- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `kill` / `literal`
 						- `target` / `argument` / `minecraft:entity`
 						- `mine` / `literal`
@@ -835,13 +835,13 @@
 	- `targetPos` / `argument` / `minecraft:block_pos`
 	- `slot` / `argument` / `minecraft:item_slot`
 	- `fish` / `literal`
-	- `loot_table` / `argument` / `minecraft:resource_location`
+	- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `pos` / `argument` / `minecraft:block_pos`
 	- `tool` / `argument` / `minecraft:item_stack`
 	- `mainhand` / `literal`
 	- `offhand` / `literal`
 	- `loot` / `literal`
-		- `loot_table` / `argument` / `minecraft:resource_location`
+		- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `kill` / `literal`
 			- `target` / `argument` / `minecraft:entity`
 			- `mine` / `literal`
@@ -851,13 +851,13 @@
 				- `offhand` / `literal`
 				- `count` / `argument` / `brigadier:integer`
 					- `fish` / `literal`
-					- `loot_table` / `argument` / `minecraft:resource_location`
+					- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `pos` / `argument` / `minecraft:block_pos`
 					- `tool` / `argument` / `minecraft:item_stack`
 					- `mainhand` / `literal`
 					- `offhand` / `literal`
 					- `loot` / `literal`
-						- `loot_table` / `argument` / `minecraft:resource_location`
+						- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 						- `kill` / `literal`
 							- `target` / `argument` / `minecraft:entity`
 							- `mine` / `literal`
@@ -868,13 +868,13 @@
 - `insert` / `literal`
 	- `targetPos` / `argument` / `minecraft:block_pos`
 	- `fish` / `literal`
-	- `loot_table` / `argument` / `minecraft:resource_location`
+	- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `pos` / `argument` / `minecraft:block_pos`
 	- `tool` / `argument` / `minecraft:item_stack`
 	- `mainhand` / `literal`
 	- `offhand` / `literal`
 	- `loot` / `literal`
-		- `loot_table` / `argument` / `minecraft:resource_location`
+		- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `kill` / `literal`
 			- `target` / `argument` / `minecraft:entity`
 			- `mine` / `literal`
@@ -885,13 +885,13 @@
 	- `give` / `literal`
 		- `players` / `argument` / `minecraft:entity`
 		- `fish` / `literal`
-		- `loot_table` / `argument` / `minecraft:resource_location`
+		- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `pos` / `argument` / `minecraft:block_pos`
 		- `tool` / `argument` / `minecraft:item_stack`
 		- `mainhand` / `literal`
 		- `offhand` / `literal`
 		- `loot` / `literal`
-			- `loot_table` / `argument` / `minecraft:resource_location`
+			- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `kill` / `literal`
 				- `target` / `argument` / `minecraft:entity`
 				- `mine` / `literal`
@@ -902,13 +902,13 @@
 		- `spawn` / `literal`
 			- `targetPos` / `argument` / `minecraft:vec3`
 			- `fish` / `literal`
-			- `loot_table` / `argument` / `minecraft:resource_location`
+			- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `pos` / `argument` / `minecraft:block_pos`
 			- `tool` / `argument` / `minecraft:item_stack`
 			- `mainhand` / `literal`
 			- `offhand` / `literal`
 			- `loot` / `literal`
-				- `loot_table` / `argument` / `minecraft:resource_location`
+				- `loot_table` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `kill` / `literal`
 					- `target` / `argument` / `minecraft:entity`
 					- `mine` / `literal`
@@ -944,14 +944,14 @@
 		- `structure` / `argument` / `missingArgumentTypeUsingRegistryTypes`
 		- `pos` / `argument` / `minecraft:block_pos`
 		- `template` / `literal`
-			- `template` / `argument` / `minecraft:resource_location`
+			- `template` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `pos` / `argument` / `minecraft:block_pos`
 			- `rotation` / `argument` / `minecraft:template_rotation`
 			- `mirror` / `argument` / `minecraft:template_mirror`
 			- `integrity` / `argument` / `brigadier:float`
 			- `seed` / `argument` / `brigadier:integer`
 # `playsound` Command
-- `sound` / `argument` / `minecraft:resource_location`
+- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `master` / `literal`
 - `targets` / `argument` / `minecraft:entity`
 - `pos` / `argument` / `minecraft:vec3`
@@ -1016,22 +1016,22 @@
 # `recipe` Command
 - `give` / `literal`
 - `targets` / `argument` / `minecraft:entity`
-- `recipe` / `argument` / `minecraft:resource_location`
+- `recipe` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `*` / `literal`
 - `take` / `literal`
 	- `targets` / `argument` / `minecraft:entity`
-	- `recipe` / `argument` / `minecraft:resource_location`
+	- `recipe` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `*` / `literal`
 # `say` Command
 - `message` / `argument` / `minecraft:message`
 # `schedule` Command
 - `function` / `literal`
-- `function` / `argument` / `minecraft:function`
+- `function` / `argument` / `minecraft:function` / `suggestion_provider:true`
 - `time` / `argument` / `minecraft:time`
 - `append` / `literal`
 - `replace` / `literal`
 - `clear` / `literal`
-	- `function` / `argument` / `minecraft:word`
+	- `function` / `argument` / `minecraft:word` / `suggestion_provider:true`
 # `scoreboard` Command
 - `objectives` / `literal`
 - `list` / `literal`
@@ -1053,33 +1053,33 @@
 			- `objective` / `argument` / `minecraft:objective`
 - `players` / `literal`
 	- `list` / `literal`
-	- `target` / `argument` / `minecraft:score_holder`
+	- `target` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 	- `set` / `literal`
-		- `targets` / `argument` / `minecraft:score_holder`
+		- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 		- `objective` / `argument` / `minecraft:objective`
 		- `score` / `argument` / `brigadier:integer`
 		- `get` / `literal`
-			- `target` / `argument` / `minecraft:score_holder`
+			- `target` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 			- `objective` / `argument` / `minecraft:objective`
 			- `add` / `literal`
-				- `targets` / `argument` / `minecraft:score_holder`
+				- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 				- `objective` / `argument` / `minecraft:objective`
 				- `score` / `argument` / `brigadier:integer`
 				- `remove` / `literal`
-					- `targets` / `argument` / `minecraft:score_holder`
+					- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 					- `objective` / `argument` / `minecraft:objective`
 					- `score` / `argument` / `brigadier:integer`
 					- `reset` / `literal`
-						- `targets` / `argument` / `minecraft:score_holder`
+						- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 						- `objective` / `argument` / `minecraft:objective`
 						- `enable` / `literal`
-							- `targets` / `argument` / `minecraft:score_holder`
-							- `objective` / `argument` / `minecraft:objective`
+							- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
+							- `objective` / `argument` / `minecraft:objective` / `suggestion_provider:true`
 							- `operation` / `literal`
-								- `targets` / `argument` / `minecraft:score_holder`
+								- `targets` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 								- `targetObjective` / `argument` / `minecraft:objective`
 								- `operation` / `argument` / `minecraft:operation`
-								- `source` / `argument` / `minecraft:score_holder`
+								- `source` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 								- `sourceObjective` / `argument` / `minecraft:objective`
 # `seed` Command
 # `setblock` Command
@@ -1111,29 +1111,29 @@
 # `stopsound` Command
 - `targets` / `argument` / `minecraft:entity`
 - `*` / `literal`
-- `sound` / `argument` / `minecraft:resource_location`
+- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 - `master` / `literal`
-	- `sound` / `argument` / `minecraft:resource_location`
+	- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 	- `music` / `literal`
-		- `sound` / `argument` / `minecraft:resource_location`
+		- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 		- `record` / `literal`
-			- `sound` / `argument` / `minecraft:resource_location`
+			- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 			- `weather` / `literal`
-				- `sound` / `argument` / `minecraft:resource_location`
+				- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 				- `block` / `literal`
-					- `sound` / `argument` / `minecraft:resource_location`
+					- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 					- `hostile` / `literal`
-						- `sound` / `argument` / `minecraft:resource_location`
+						- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 						- `neutral` / `literal`
-							- `sound` / `argument` / `minecraft:resource_location`
+							- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 							- `player` / `literal`
-								- `sound` / `argument` / `minecraft:resource_location`
+								- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 								- `ambient` / `literal`
-									- `sound` / `argument` / `minecraft:resource_location`
+									- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 									- `voice` / `literal`
-										- `sound` / `argument` / `minecraft:resource_location`
+										- `sound` / `argument` / `minecraft:resource_location` / `suggestion_provider:true`
 # `summon` Command
-- `entity` / `argument` / `minecraft:entity_summon`
+- `entity` / `argument` / `minecraft:entity_summon` / `suggestion_provider:true`
 - `pos` / `argument` / `minecraft:vec3`
 - `nbt` / `argument` / `minecraft:nbt_compound_tag`
 # `tag` Command
@@ -1141,7 +1141,7 @@
 - `add` / `literal`
 - `name` / `argument` / `minecraft:word`
 - `remove` / `literal`
-	- `name` / `argument` / `minecraft:word`
+	- `name` / `argument` / `minecraft:word` / `suggestion_provider:true`
 	- `list` / `literal`
 # `team` Command
 - `list` / `literal`
@@ -1155,9 +1155,9 @@
 			- `team` / `argument` / `minecraft:team`
 			- `join` / `literal`
 				- `team` / `argument` / `minecraft:team`
-				- `members` / `argument` / `minecraft:score_holder`
+				- `members` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 				- `leave` / `literal`
-					- `members` / `argument` / `minecraft:score_holder`
+					- `members` / `argument` / `minecraft:score_holder` / `suggestion_provider:true`
 					- `modify` / `literal`
 						- `team` / `argument` / `minecraft:team`
 						- `displayName` / `literal`
@@ -1234,7 +1234,7 @@
 			- `stay` / `argument` / `brigadier:integer`
 			- `fadeOut` / `argument` / `brigadier:integer`
 # `trigger` Command
-- `objective` / `argument` / `minecraft:objective`
+- `objective` / `argument` / `minecraft:objective` / `suggestion_provider:true`
 - `add` / `literal`
 - `value` / `argument` / `brigadier:integer`
 - `set` / `literal`
