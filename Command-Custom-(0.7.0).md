@@ -129,4 +129,4 @@ TPA commands
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/b6m0rGBCygo/0.jpg)](https://www.youtube.com/watch?v=b6m0rGBCygo "Command Aliases 0.7.0 - Custom Command - TPA commands")
 
-[Gist for commands](https://gist.github.com/FlashyReese/d24cd9eebedce8c4b968fee30283b7c7)
+[Gist for commands](https://gist.github.com/FlashyReese/d24cd9eebedce8c4b968fee30283b7c7/a2e56b4358cf86395a7500d6150ab181d277b9f1)
