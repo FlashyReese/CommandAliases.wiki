@@ -55,4 +55,22 @@ Let's get started.
   }
 ```
 
+## Suggestion Provider
+
+| Suggestion Mode        | Description                                                                                        | Command Aliases Version |
+| ---------------------- | -------------------------------------------------------------------------------------------------- | ----------------------- |
+| `DATABASE_STARTS_WITH` | Fetches a list of keys that starts with the suggestion, list key's value as a suggestion provider. | `0.8.0`                 |
+| `DATABASE_CONTAINS`    | Fetches a list of keys that contains the suggestion, list key's value as a suggestion provider.    | `0.8.0`                 |
+| `DATABASE_ENDS_WITH`   | Fetches a list of keys that ends with the suggestion, list key's value as a suggestion provider.   | `0.8.0`                 |
+| `JSON_LIST`            | Uses suggestion as JSON string list as a suggestion provider.                                      | `0.8.0`                 |
+| `VANILLA`              | Uses vanilla suggestion providers as a suggestion provider. This list might not be complete.       | `0.9.0`                 |
+| `ASK_SERVER`           | Asks the server using a command as a suggestion. Requires using the vanilla command tree.          | `0.9.0`                 |
+
+```json5
+"suggestionProvider": { // Optional | Suggestion Provider
+	"suggestionMode": "DATABASE_STARTS_WITH", // Required | Suggestion Mode - List can be found here <Link>
+	"suggestion": "$executor_name().home.suggestions" // Required | Suggestion
+}
+```
+
 [Gist of commands from Command-Custom-(0.7.0) with suggestion providers](https://gist.github.com/FlashyReese/d24cd9eebedce8c4b968fee30283b7c7/969b7a5644822e1a69773ee7a5aff257fb80376e)
