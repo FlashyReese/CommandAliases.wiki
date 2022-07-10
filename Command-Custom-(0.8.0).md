@@ -63,8 +63,6 @@ Let's get started.
 | `DATABASE_CONTAINS`    | Fetches a list of keys that contains the suggestion, list key's value as a suggestion provider.    | `0.8.0`                 |
 | `DATABASE_ENDS_WITH`   | Fetches a list of keys that ends with the suggestion, list key's value as a suggestion provider.   | `0.8.0`                 |
 | `JSON_LIST`            | Uses suggestion as JSON string list as a suggestion provider.                                      | `0.8.0`                 |
-| `VANILLA`              | Uses vanilla suggestion providers as a suggestion provider. This list might not be complete.       | `0.9.0`                 |
-| `ASK_SERVER`           | Asks the server using a command as a suggestion. Requires using the vanilla command tree.          | `0.9.0`                 |
 
 ```json5
 "suggestionProvider": { // Optional | Suggestion Provider
