@@ -1,5 +1,11 @@
 Welcome to the Command Aliases wiki!
 
+
+# Command Aliases 1.0.0
+For releases `1.0.0` and above the wiki has been moved to [here](https://wiki.commandaliases.flashyreese.me/)
+
+The older wiki is not valid in the newer releases.
+
 # Command Aliases 0.7.0 - Custom Commands
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/kNRw1X_FCq4/0.jpg)](https://www.youtube.com/watch?v=kNRw1X_FCq4 "Command Aliases 0.7.0 - Custom Command")
