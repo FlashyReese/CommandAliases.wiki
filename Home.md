@@ -2,7 +2,7 @@ Welcome to the Command Aliases wiki!
 
 
 # Command Aliases 1.0.0
-For releases `1.0.0` and above the wiki has been moved to [here](https://wiki.commandaliases.flashyreese.me/)
+For releases `1.0.0` and above the wiki has been moved to [here](https://wiki.flashyreese.me/books/command-aliases)
 
 The older wiki is not valid in the newer releases.
 
